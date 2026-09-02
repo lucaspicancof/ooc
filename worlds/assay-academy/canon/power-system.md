@@ -103,6 +103,42 @@ A escolha é do jogador e acontece na cena, com a sensação do afrouxamento com
 Amarra que passa muitas cenas sem uso começa a folgar por conta própria — o mundo aposenta o que
 o jogador esqueceu.
 
+## O que há no poço
+
+O sistema já dizia que **amarra sem uso começa a folgar sozinha**. Faltava dizer para onde ela
+vai quando escapa: ela cai. A Corrente corre de baixo para cima, e o que se solta desce de volta.
+
+**Uma forma que escapou de alguém não se desfaz.** Ela chega lá embaixo sem dono e continua
+fazendo a única coisa que sabia fazer, para sempre. É isso que existe no poço, e é por isso que
+existe combate.
+
+**Restos** — poço raso. Soltas fracas, quase sem forma: um frio que agarra o tornozelo, um degrau
+que não estava ali, um peso a mais na mochila. Não matam. Gastam, e é por isso que até a descida
+rasa cansa.
+
+**Soltas** — poço fundo. Forma inteira, sem dono, repetindo o gesto de origem há anos ou décadas.
+Uma solta que era um "segurar" passou trinta anos segurando o que tinha em volta, e hoje tem
+braços de silte compactado, corda velha e pedra. Uma que era um "aquecer" derreteu um corredor
+até virar vidro e continua lá dentro. **A solta não é bicho: é uma ação sem pessoa, vestida do
+que estava por perto.** Reagem ao que reconhecem — quem usa a mesma família de amarra é notado
+primeiro.
+
+**As salas que mudam de lugar.** A Ilda mapeou trechos que não estão mais onde estavam. A
+explicação está aqui e ninguém em Boa-Hora chegou nela: são soltas que foram amarras
+estruturais — o "sustentar" de alguém que morreu ainda sustentando. Elas continuam trabalhando,
+e o que elas sustentam se move.
+
+**O que há mais fundo do que a Primeira Chave já foi, ninguém sabe.** Não escreva ainda.
+
+### O que isso muda no resto do sistema
+
+O teto de 4 amarras `[P3]` deixa de ser regra de jogo e vira dívida: **a habilidade que você
+abandonar hoje é o que vai matar alguém lá embaixo daqui a vinte anos.** Todo mundo em Boa-Hora
+sabe disso e ninguém fala a respeito, porque a alternativa é parar de subir.
+
+E o impossível nº 1 ganha peso: não se copia poder alheio — mas dá para **encontrar** o poder de
+alguém lá embaixo, ainda funcionando, e ainda assim não poder vesti-lo.
+
 ## O impossível [P10]
 
 Cinco coisas que este mundo nega. O narrador não precisa recusar nada: o mundo já recusou.

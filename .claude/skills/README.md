@@ -1,6 +1,6 @@
 # Skills do OOC — como está montado e por quê
 
-Cinco skills que, juntas, formam o criador de mundos. Cada uma é um arquivo `SKILL.md` dentro
+Seis skills que, juntas, formam o criador de mundos. Cada uma é um arquivo `SKILL.md` dentro
 de uma pasta com o nome dela.
 
 ## Instalação
@@ -14,6 +14,7 @@ ooc/
 │       ├── ooc-canon/SKILL.md
 │       ├── ooc-cast/SKILL.md
 │       ├── ooc-arc/SKILL.md
+│       ├── ooc-visual/SKILL.md
 │       ├── ooc-build/SKILL.md
 │       └── ooc-review/SKILL.md
 ├── engine/
@@ -37,8 +38,16 @@ ooc-canon  →  ooc-cast  →  ooc-arc  →  ooc-build  →  ooc-review
   de poder                 ritmo        do OOC
      │            │            │            │              │
      └────────────┴────────────┴──── canon/ ┘         reprova e
-                                                       explica
+                  │                                    explica
+                  └──→  ooc-visual
+                        âncora de estilo, fichas visuais,
+                        prompts de imagem, arquivo para
+                        colar no gerador, 05-media.md
 ```
+
+`ooc-visual` é o único ramo. Exige apenas o elenco, mas rende mais depois do arco: os Image
+Hints são indício plantado `[P7]`, e indício precisa de segredo e de momento garantido para
+apontar.
 
 ## Por que não uma skill por campo do formulário
 
@@ -58,6 +67,16 @@ que é exatamente o defeito que você mais reclama nas obras que largou.
 
 **3. Skill demais é o mesmo erro do P3.** Você largou histórias porque o personagem acumulou
 habilidades que ninguém usava nem lembrava. Um repositório com doze skills tem o mesmo destino.
+
+### E por que a `ooc-visual` é exceção
+
+Ela produz o `05-media.md`, que é campo do formulário — então, pela regra acima, não deveria
+existir. Existe porque o campo é o subproduto, não o assunto. O julgamento que ela carrega é de
+outra natureza: escolher uma âncora de estilo e não misturar, traduzir a escala de poder em marca
+visível, fixar a aparência de cada personagem de forma reusável entre gerações, e decidir o que
+**não** pode aparecer em quadro nenhum. São decisões com modo de falha próprio — estilo
+inconsistente entre imagens, e segredo entregue por acidente — que nenhuma das outras cinco
+audita.
 
 ## As três regras que fazem isso funcionar
 

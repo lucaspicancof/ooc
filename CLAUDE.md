@@ -21,17 +21,24 @@ platform/ooc-fields.md      Campos e limites do formulário do OOC.
 platform/build-template.md  Formato dos arquivos de build.
 worlds/<mundo>/canon/       Rascunho longo: mundo, poder, NPCs, arcos, segredos.
 worlds/<mundo>/build/ooc/   Os nove campos, já dentro dos limites.
-.claude/skills/             As cinco skills do pipeline.
+worlds/<mundo>/visual/      prompts.md para pensar, ready-to-paste.md para colar no gerador.
+.claude/skills/             As seis skills do pipeline.
 ```
 
 ## O pipeline
 
 ```
 ooc-canon → ooc-cast → ooc-arc → ooc-build → ooc-review
+                 │
+                 └──→ ooc-visual (direção visual + 05-media.md)
 ```
 
 Cada skill tem sua própria `SKILL.md` com regras detalhadas. Não pule etapas e não rode duas de
 uma vez. `ooc-review` roda antes de qualquer publicação.
+
+`ooc-visual` é o único ramo: exige só o elenco pronto, então pode rodar logo depois de
+`ooc-cast`. Mas os Image Hints saem melhores depois de `ooc-arc`, porque é de lá que vêm os
+segredos e os momentos que a história garante que vão acontecer.
 
 ## Regras duras
 
