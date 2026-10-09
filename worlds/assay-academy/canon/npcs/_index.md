@@ -1,9 +1,9 @@
-# Elenco — Academia de Aferição
+# Cast — The Assay Academy
 
-Uma linha por NPC. Base das notas do Keyword Book.
+One line per NPC. Basis for the Keyword Book notes.
 
-- **Tércio Vaz** — E — quer a vaga de cortesia deste trimestre, a última a que tem direito — vê o jogador como variável que estragou dois anos de conta.
-- **Ilda Corvelo** — B — quer que ninguém mais morra no fundo por decisão dela — vê o jogador como estatística esperando para acontecer.
-- **Onofre Lacerda** — A — quer se aposentar com a Tábua intacta — vê o jogador como Rascunho, e isso para ele é fato, não ofensa.
-- **Quina** — E, catadora — quer o dinheiro exato de uma dívida da família — vê o jogador como um par de mãos com crachá válido.
-- **Bento Aguiar** — F — quer estar perto de uma história boa, não quer ficar forte — vê o jogador como material promissor.
+- **Tércio Vaz** — E — wants this term's courtesy slot, the last one he is entitled to — sees the player as the variable that ruined two years of arithmetic.
+- **Ilda Corvelo** — B — wants nobody else to die deep on her decision — sees the player as a statistic waiting to happen.
+- **Onofre Lacerda** — A — wants to retire with the Board intact — sees the player as a Draft, and to him that is fact, not insult.
+- **Quina** — E, scavenger — wants the exact sum of a family debt — sees the player as a pair of hands with a valid badge.
+- **Bento Aguiar** — F — wants to be near a good story, does not want to get strong — sees the player as promising material.

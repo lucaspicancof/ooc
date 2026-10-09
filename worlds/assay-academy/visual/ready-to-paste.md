@@ -1,36 +1,36 @@
-# Prompts para colar — Academia de Aferição
+# Ready-to-paste prompts — The Assay Academy
 
-Cada bloco é completo e independente. Não precisa consultar outro arquivo, não precisa juntar
-pedaço nenhum. Copie o bloco inteiro e cole.
+Every block is complete and self-contained. No other file to consult, no pieces to assemble.
+Copy the whole block and paste it.
 
 **Natural** = Midjourney, NijiJourney, Gemini, Leonardo. **Tags** = NovelAI, PixAI, Tensor.Art,
-SeaArt, Stable Diffusion, ComfyUI. O negativo de cada imagem serve para os dois — no Midjourney,
-use `--no lowres, bad anatomy, ...` no fim da linha em vez de campo separado.
+SeaArt, Stable Diffusion, ComfyUI. Each image's negative serves both — in Midjourney, use
+`--no lowres, bad anatomy, ...` at the end of the line instead of a separate field.
 
-> ## ⚠️ Para os retratos, prefira o bloco Tags
+> ## ⚠️ For portraits, prefer the Tags block
 >
-> Testamos três rodadas de prompt no gerador tipo Gemini. **Toda instrução de conteúdo entrou**
-> — equipamento, anel âmbar aceso, lampião, guincho, punho puído, fundo. **Nenhuma instrução de
-> renderização entrou**: `no heavy black outlines`, `no comic book inking` e `close-up, face
-> large in frame` foram ignorados nas três, mesmo estando no prompt positivo.
+> We ran three rounds of prompting on a Gemini-class generator. **Every content instruction
+> landed** — gear, lit amber ring, lantern, winch, frayed cuff, background. **No rendering
+> instruction landed**: `no heavy black outlines`, `no comic book inking` and `close-up, face
+> large in frame` were ignored all three times, even sitting in the positive prompt.
 >
-> Isso é **estilo de casa travado da ferramenta**, não prompt ruim. Ferramenta desse tipo desenha
-> o que você pede, do jeito que ela desenha.
+> That is a **locked house style in the tool**, not a bad prompt. A tool like that draws what you
+> ask for, the way it draws.
 >
-> O traço das capas populares do OOC — contorno fino, gradiente aerografado, íris grande com
-> reflexo — vem de **modelo de anime treinado em tags**: NovelAI, ou checkpoints SDXL tipo
-> Illustrious / NoobAI / Pony no Tensor.Art, PixAI e SeaArt (os três com nível gratuito). Nesses
-> o **campo de negativo funciona de verdade**, o que também resolve o texto aparecendo nas placas.
+> The look of popular OOC covers — thin linework, airbrushed gradients, large reflective irises —
+> comes from **tag-trained anime models**: NovelAI, or SDXL checkpoints such as Illustrious,
+> NoobAI and Pony on Tensor.Art, PixAI and SeaArt (all three have free tiers). On those the
+> **negative field actually works**, which also fixes text turning up on the signs.
 
-**Ordem:** gere o nº 1 primeiro e itere até ficar bom. Ele é o padrão de estilo; os outros usam a
-imagem aprovada dele como referência. Fora de ordem, você gasta crédito à toa.
+**Order:** generate nº 1 first and iterate until it is right. It is the style standard; the
+others use the approved image as a visual reference. Out of order, you burn credits for nothing.
 
-**Tamanho:** tudo em 2:3. Gere 832×1248 ou 1024×1536. Os três ending cards (7, 8 e 9) precisam
-sair em **1005 × 1490 px** — faça upscale.
+**Size:** everything in 2:3. Generate 832×1248 or 1024×1536. The three ending cards (7, 8 and 9)
+have to come out at **1005 × 1490 px** — upscale them.
 
 ---
 
-## 1. Tércio Vaz — gere este primeiro
+## 1. Tércio Vaz — generate this one first
 
 **Natural**
 ```
@@ -42,7 +42,7 @@ close-up bust portrait, face large in frame, three-quarter view, of a 19-year-ol
 1boy, solo, black hair, short hair, side part, dark brown eyes, hooded eyes, olive school uniform, buttoned collar, id badge, one olive stripe on badge, worn badge, holding blank notebook, climbing harness, carabiner on belt, frayed cuffs, one sleeve pushed up, glowing amber ring scar on forearm, neutral expression, close-up, face focus, blurred noticeboard background, winch, pit entrance in background, anime style, glossy, soft gradient shading, luminous skin, detailed reflective eyes, thin clean lineart, rim light, bloom, vibrant, amber and cyan accents, absurdres, olive and grey tones, amber accent, masterpiece, best quality
 ```
 
-**Negativo**
+**Negative**
 ```
 lowres, bad anatomy, bad hands, extra digits, watermark, signature, text, jpeg artifacts, blurry, deformed face, multiple views, comic book style, thick black outlines, cross hatching, gritty texture, muted colors
 ```
@@ -61,7 +61,7 @@ close-up bust portrait, face large in frame, three-quarter view, of a short 15-y
 1boy, solo, short boy, light brown hair, curly hair, messy hair, honey brown eyes, round eyes, freckles, oversized olive uniform, rolled sleeves, paper id badge, no stripes on badge, pencil behind ear, oversized descent belt, large lantern on belt, long sleeves, covered forearms, grinning, close-up, face focus, school courtyard background, pit entrance, winch, anime style, glossy, soft gradient shading, luminous skin, detailed reflective eyes, thin clean lineart, rim light, bloom, vibrant, amber and cyan accents, absurdres, olive and grey tones, amber accent, masterpiece, best quality
 ```
 
-**Negativo**
+**Negative**
 ```
 lowres, bad anatomy, bad hands, extra digits, watermark, signature, text, jpeg artifacts, blurry, deformed face, multiple views, comic book style, thick black outlines, cross hatching, gritty texture, muted colors
 ```
@@ -80,7 +80,7 @@ close-up bust portrait, face large in frame, three-quarter view, of a 21-year-ol
 1girl, solo, black hair, short hair, uneven bangs, dark brown eyes, tan skin, calloused hands, scar on palm, oversized coat, rope over shoulder, worn backpack, torn off patch, cancelled id badge, diagonal cut on badge, lantern on belt, dirty boots, sleeve pushed up, glowing amber ring scar on forearm, raised eyebrow, close-up, face focus, bright alley background, open pit entrance, amber light from below, anime style, glossy, soft gradient shading, luminous skin, detailed reflective eyes, thin clean lineart, rim light, bloom, vibrant, amber and cyan accents, absurdres, olive and grey tones, amber accent, masterpiece, best quality
 ```
 
-**Negativo**
+**Negative**
 ```
 lowres, bad anatomy, bad hands, extra digits, watermark, signature, text, jpeg artifacts, blurry, deformed face, multiple views, comic book style, thick black outlines, cross hatching, gritty texture, muted colors
 ```
@@ -99,7 +99,7 @@ close-up bust portrait, face large in frame, three-quarter view, of a 23-year-ol
 1girl, solo, dark brown hair, low ponytail, tied hair, grey green eyes, straight eyebrows, tan skin, thin jaw scar, wine red coat, wine collar, chest harness, buckle, id badge, four stripes on badge, carabiners, sleeves pushed up, four ring scars on forearm, two glowing amber, stern expression, turning away, close-up, face focus, equipment room background, coiled ropes, lanterns, anime style, glossy, soft gradient shading, luminous skin, detailed reflective eyes, thin clean lineart, rim light, bloom, vibrant, amber and cyan accents, absurdres, olive and wine tones, amber accent, masterpiece, best quality
 ```
 
-**Negativo**
+**Negative**
 ```
 lowres, bad anatomy, bad hands, extra digits, watermark, signature, text, jpeg artifacts, blurry, deformed face, multiple views, comic book style, thick black outlines, cross hatching, gritty texture, muted colors
 ```
@@ -118,14 +118,14 @@ close-up bust portrait, face large in frame, three-quarter view, of a 60-year-ol
 1boy, solo, old man, white hair, short hair, receding hairline, reading glasses, light brown eyes, age spots, ink stained fingers, grey lab coat, pen in pocket, rubber stamp, id badge, hollow rectangle on badge, no stripes, no equipment, rolled sleeves, four faded ring scars on forearm, distracted kind expression, looking away, close-up, face focus, filing cabinets background, old apparatus, anime style, glossy, soft gradient shading, luminous skin, detailed reflective eyes, thin clean lineart, rim light, bloom, vibrant, amber and cyan accents, absurdres, olive and grey tones, amber accent, masterpiece, best quality
 ```
 
-**Negativo**
+**Negative**
 ```
 lowres, bad anatomy, bad hands, extra digits, watermark, signature, text, jpeg artifacts, blurry, deformed face, multiple views, comic book style, thick black outlines, cross hatching, gritty texture, muted colors
 ```
 
 ---
 
-## 6. CAPA — Title Image `obrigatória`
+## 6. COVER — Title Image `required`
 
 **Natural**
 ```
@@ -137,14 +137,14 @@ cinematic key visual, a lone student seen from behind in near silhouette standin
 1boy, solo, from behind, silhouette, no face, standing at pit edge, looking down, coiled rope on shoulder, open stone shaft, deep drop, strong amber backlight from below, rim lighting, cyan violet dusk sky, ranking board on wall behind, illegible columns, iron winch tower, vertical composition, depth, anime style, glossy, soft gradient shading, luminous skin, detailed reflective eyes, thin clean lineart, rim light, bloom, vibrant, amber and cyan accents, absurdres, olive and grey tones, amber accent, detailed background, masterpiece, best quality
 ```
 
-**Negativo**
+**Negative**
 ```
 lowres, bad anatomy, bad hands, extra digits, watermark, signature, text, jpeg artifacts, blurry, deformed face, multiple views, comic book style, thick black outlines, cross hatching, gritty texture, muted colors
 ```
 
 ---
 
-## 7. Ending card — A décima medição (SSR) `obrigatória · 1005×1490`
+## 7. Ending card — The Tenth Measurement (SSR) `required · 1005×1490`
 
 **Natural**
 ```
@@ -156,14 +156,14 @@ an old wooden desk drawer pulled open at night, nine signed assessment forms sor
 no humans focus, open drawer, stacks of paper, documents, two piles, blank form, old hand, ink stained fingers, rubber stamp, desk lamp, night, dim room, pale white light on paper, close up, anime style, glossy, soft gradient shading, luminous skin, detailed reflective eyes, thin clean lineart, rim light, bloom, vibrant, amber and cyan accents, absurdres, grey and amber tones, detailed background, masterpiece, best quality
 ```
 
-**Negativo**
+**Negative**
 ```
 lowres, bad anatomy, bad hands, extra digits, watermark, signature, text, jpeg artifacts, blurry, deformed face, multiple views, comic book style, thick black outlines, cross hatching, gritty texture, muted colors
 ```
 
 ---
 
-## 8. Ending card — Desceram dois, subiram dois (R) `obrigatória · 1005×1490`
+## 8. Ending card — Two Went Down, Two Came Up (R) `required · 1005×1490`
 
 **Natural**
 ```
@@ -175,14 +175,14 @@ a freshly posted ranking sheet on a courtyard wall at seven in the morning, seen
 1boy, from behind, head out of frame, faceless, over the shoulder, ranking board, list of names, courtyard wall, early morning, overcast, empty courtyard, olive uniform sleeve, anime style, glossy, soft gradient shading, luminous skin, detailed reflective eyes, thin clean lineart, rim light, bloom, vibrant, amber and cyan accents, absurdres, olive and grey tones, detailed background, masterpiece, best quality
 ```
 
-**Negativo**
+**Negative**
 ```
 lowres, bad anatomy, bad hands, extra digits, watermark, signature, text, jpeg artifacts, blurry, deformed face, multiple views, comic book style, thick black outlines, cross hatching, gritty texture, muted colors
 ```
 
 ---
 
-## 9. Ending card — O trimestre fecha (N) `obrigatória · 1005×1490`
+## 9. Ending card — The Term Closes (N) `required · 1005×1490`
 
 **Natural**
 ```
@@ -194,14 +194,14 @@ a new ranking sheet being smoothed onto a courtyard wall at dawn, the old sheet 
 multiple people from behind, faceless, crowd, ranking board, new paper, crumpled paper on ground, courtyard wall, dawn, warm sunlight, stone pavement, anime style, glossy, soft gradient shading, luminous skin, detailed reflective eyes, thin clean lineart, rim light, bloom, vibrant, amber and cyan accents, absurdres, olive and grey tones, amber accent, detailed background, masterpiece, best quality
 ```
 
-**Negativo**
+**Negative**
 ```
 lowres, bad anatomy, bad hands, extra digits, watermark, signature, text, jpeg artifacts, blurry, deformed face, multiple views, comic book style, thick black outlines, cross hatching, gritty texture, muted colors
 ```
 
 ---
 
-## 10. Cena — Semana de realocação (turno 1)
+## 10. Scene — Reallocation Week (turn 1)
 
 **Natural**
 ```
@@ -213,14 +213,14 @@ first person point of view looking up at a public ranking board, own hands holdi
 pov, first person view, own hands, holding paper id badge, no stripes on badge, ranking board, columns of names, 1boy in background, short boy, curly hair, oversized olive uniform, pointing, talking, morning light, crowded courtyard, anime style, glossy, soft gradient shading, luminous skin, detailed reflective eyes, thin clean lineart, rim light, bloom, vibrant, amber and cyan accents, absurdres, olive and grey tones, masterpiece, best quality
 ```
 
-**Negativo**
+**Negative**
 ```
 lowres, bad anatomy, bad hands, extra digits, watermark, signature, text, jpeg artifacts, blurry, deformed face, multiple views, comic book style, thick black outlines, cross hatching, gritty texture, muted colors
 ```
 
 ---
 
-## 11. Cena — O Registro lacra uma boca (turno 4)
+## 11. Scene — The Registry seals a mouth (turn 4)
 
 **Natural**
 ```
@@ -232,14 +232,14 @@ a narrow stone pit mouth in a back alley being sealed with fresh planks and an o
 2boys, 1girl, pit entrance, sealed with planks, wax seal, olive uniform clerks, working, watching from distance, oversized coat, rope over shoulder, back alley, stone, late afternoon, long shadows, anime style, glossy, soft gradient shading, luminous skin, detailed reflective eyes, thin clean lineart, rim light, bloom, vibrant, amber and cyan accents, absurdres, olive and grey tones, detailed background, masterpiece, best quality
 ```
 
-**Negativo**
+**Negative**
 ```
 lowres, bad anatomy, bad hands, extra digits, watermark, signature, text, jpeg artifacts, blurry, deformed face, multiple views, comic book style, thick black outlines, cross hatching, gritty texture, muted colors
 ```
 
 ---
 
-## 12. Cena — O anúncio da vaga (turno 9–10)
+## 12. Scene — The slot is announced (turns 9-10)
 
 **Natural**
 ```
@@ -251,14 +251,14 @@ a small official notice freshly pinned beside a huge ranking board, a 19-year-ol
 1boy, solo focus, black hair, side part, immaculate olive uniform, id badge, one stripe on badge, standing still, holding notebook at side, small notice on board, ranking board, people walking away, midday, flat light, courtyard, anime style, glossy, soft gradient shading, luminous skin, detailed reflective eyes, thin clean lineart, rim light, bloom, vibrant, amber and cyan accents, absurdres, olive and grey tones, masterpiece, best quality
 ```
 
-**Negativo**
+**Negative**
 ```
 lowres, bad anatomy, bad hands, extra digits, watermark, signature, text, jpeg artifacts, blurry, deformed face, multiple views, comic book style, thick black outlines, cross hatching, gritty texture, muted colors
 ```
 
 ---
 
-## 13. Cena — A Primeira Chave suspende as descidas (turno 15)
+## 13. Scene — The First Key suspends descents (turn 15)
 
 **Natural**
 ```
@@ -270,17 +270,17 @@ a woman in a wine-red deep-descent coat with a chest harness standing at a pit m
 1girl, wine red coat, chest harness, four stripes on badge, raised hand, blocking the way, pit entrance, night, line of students waiting, covered stretcher in background, indistinct, amber lamplight from below, anime style, glossy, soft gradient shading, luminous skin, detailed reflective eyes, thin clean lineart, rim light, bloom, vibrant, amber and cyan accents, absurdres, wine and olive tones, amber accent, detailed background, masterpiece, best quality
 ```
 
-**Negativo**
+**Negative**
 ```
 lowres, bad anatomy, bad hands, extra digits, watermark, signature, text, jpeg artifacts, blurry, deformed face, multiple views, comic book style, thick black outlines, cross hatching, gritty texture, muted colors
 ```
 
 ---
 
-## 14. Uma solta no poço fundo — gere esta em segundo
+## 14. A Slip in the deep pit — generate this one second
 
-É a imagem que decide se o mundo parece o que você quer. Se ela não te convencer, o problema é
-de direção e não de prompt, e a gente mexe na direção antes de gerar mais alguma coisa.
+This is the image that decides whether the world looks the way you want. If it does not convince
+you, the problem is direction rather than prompting, and we fix the direction before generating anything else.
 
 **Natural**
 ```
@@ -292,7 +292,7 @@ a towering monster with no head and no face, shaped like a grasping human arm an
 monster, headless, faceless, giant arm shaped creature, made of packed dirt, rotten rope, iron rings, broken stone, cold cyan white glow from seams, vertical stone shaft, iron beams, chalk marks on wall, fallen lantern, warm amber light from floor, 1boy from behind, small for scale, climbing harness, extreme perspective, depth, anime style, glossy, soft gradient shading, luminous skin, detailed reflective eyes, thin clean lineart, rim light, bloom, vibrant, amber and cyan accents, absurdres, detailed background, masterpiece, best quality
 ```
 
-**Negativo**
+**Negative**
 ```
 lowres, bad anatomy, bad hands, extra digits, watermark, signature, text, jpeg artifacts, blurry, deformed face, multiple views, comic book style, thick black outlines, cross hatching, gritty texture, muted colors, cute, chibi
 ```

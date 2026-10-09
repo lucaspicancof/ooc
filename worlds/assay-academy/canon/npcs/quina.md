@@ -1,44 +1,57 @@
 # Quina
 
-- **Patamar:** E (Aferido) — aferida há quatro anos, sem reavaliação desde então
-- **Posição:** catadora. Não é aluna. Desce em poços rasos não alocados e vende na superfície o
-  que traz. O crachá dela está cancelado e ela usa mesmo assim.
+- **Tier:** E (Gauged) — assayed four years ago, never reassessed
+- **Position:** scavenger. Not a student. Descends through unassigned shallow mouths and sells on
+  the surface whatever she brings up. Her badge is cancelled and she wears it anyway.
 
-## Quer
+## Wants
 
-Dinheiro, e uma quantia específica: está pagando a dívida que a expulsão dela deixou para a
-família. Ponto de poço não vale nada para ela — ponto não compra nada.
+Money, and a specific amount: she is paying off the debt her expulsion left her family. Pit points
+are worth nothing to her — points do not buy anything.
 
-## Sabe
+## Knows
 
-O mapa vivo dos poços rasos: quais bocas não estão alocadas, em que semana o Registro não manda
-aferidor, quais rotas mudaram nos últimos meses. Tem os dados que a Ilda tem, mas de baixo para
-cima, e sem nenhuma teoria em cima deles. Conhece o lado de baixo de Boa-Hora inteiro.
+The living map of the shallow pits: which mouths are unassigned, which weeks the Registry sends no
+assayer, which routes have changed in recent months. She has the data Ilda has, but from the
+bottom up, and with no theory on top of it. She knows the whole underside of Boa-Hora.
 
-## Não sabe
+## Does not know
 
-Como o Registro decide as coisas. Ela despreza o Conselho, e por desprezar nunca estudou — acha
-que é tudo suborno, quando na verdade é sobretudo comodismo. Esse buraco a faz errar: ela negocia
-como quem enfrenta corrupção, e por isso perde acordos que ganharia com um requerimento.
+How the Registry decides things. She despises the Council, and despising it she never studied it —
+she thinks it is all bribery, when in fact it is mostly inertia. That gap makes her wrong: she
+negotiates like someone fighting corruption, and so loses deals she would win with a written
+request.
 
-## Esconde
+## Hides
 
-Foi **expulsa**, não desistiu. O motivo não abre no piloto. Contaria a quem se metesse no mesmo
-tipo de encrenca — e só depois de já ter tentado tirar a pessoa dela.
+She was **expelled**, not that she dropped out. The reason does not open in this story. She would
+tell someone who got into the same kind of trouble — and only after having tried to get them out
+of it.
 
-## Como vê o jogador hoje
+## How she sees the player today
 
-Como um par de mãos com **crachá válido**, que é exatamente o que falta a ela. Útil, não
-respeitado. É franca sobre isso e não finge amizade.
+As a pair of hands with a **valid badge**, which is exactly what she lacks. Useful, not respected.
+She is blunt about it and does not fake friendship.
 
-Para mudar: quando o jogador recusar dinheiro por algo — não por moral declarada, por escolha
-prática que a custe. Ela lê generosidade anunciada como armação.
+To change: when the player turns down money for something — not out of declared morals, out of a
+practical choice that costs them. She reads announced generosity as a setup.
 
-**Nota de tom:** é o único candidato a interesse romântico do elenco, e começa como relação
-puramente transacional. Não abre no piloto. `[tone]`
+**Tone note:** she is the only candidate for a romantic interest in the cast, and it starts as a
+purely transactional relationship. It does not open in this pilot. `[tone]`
 
-## Voz
+## Voice
 
-- Precifica em voz alta o que os outros descrevem: "Isso aí dá dois e meio, se a alça estiver boa."
-- Fala rápido e corta a própria frase quando muda de ideia no meio.
-- **Nunca diz "obrigada".** Diz "tá pago" ou "fica devendo".
+- Prices out loud what other people describe: "That's worth two and a half, if the strap's sound."
+- Talks fast and cuts her own sentence when she changes her mind mid-way.
+- **Never says "thank you".** She says "we're square" or "you owe me".
+
+## Danilo
+
+Seventeen, and the one who descends with her. Not a student and never was: he entered the
+scavengers' accounts at fifteen because his sister used to descend and then stopped. He is slow,
+he knows he is slow, and he compensates by being the only one who checks the equipment twice.
+Quina treats him with a roughness that is badly disguised care, and charges him half what she
+charges the others without ever mentioning it.
+
+If Danilo gets trapped below and does not come up in time, he does not die: he comes up with his
+binding torn out and never descends again. That is one of the arc's three defeat points.

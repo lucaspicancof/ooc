@@ -1,32 +1,32 @@
-# Prompts de imagem — Academia de Aferição
+# Image prompts — The Assay Academy
 
-> **Só quer colar no gerador?** Use [`ready-to-paste.md`](ready-to-paste.md) — lá cada bloco é
-> autossuficiente, com o negativo junto, sem explicação no meio. Este arquivo aqui é o de
-> trabalho: traz o porquê de cada enquadramento e o que ficou de fora.
+> **Just want to paste into the generator?** Use [`ready-to-paste.md`](ready-to-paste.md) — every
+> block there is self-contained, negative included, with no commentary in between. This file is
+> the working one: it carries the reasoning behind each framing and what was left out.
 
-Dois formatos por imagem. Direção completa em [`canon/visual.md`](../canon/visual.md).
+Two formats per image. Full direction in [`canon/visual.md`](../canon/visual.md).
 
-**Gere nesta ordem.** O primeiro define o padrão de tudo — itere nele até ficar bom, depois use
-a imagem aprovada como referência visual para os outros. Fazer fora de ordem custa crédito à toa.
+**Generate in this order.** The first sets the standard for everything — iterate on it until it
+is right, then use the approved image as a visual reference for the rest.
 
-**Negativos, sempre os mesmos:**
+**Negatives, always the same:**
 
 ```
 lowres, bad anatomy, bad hands, extra digits, watermark, signature, text, jpeg artifacts, blurry, deformed face, multiple views, comic book style, thick black outlines, cross hatching, gritty texture, muted colors
 ```
 
-`text` fica nos negativos de propósito: ferramenta de IA não escreve letra legível, e por isso o
-rank se lê **contando barras no crachá**, nunca lendo o nome.
+`text` sits in the negatives on purpose: AI tools do not write legible letters, which is why rank
+is read by **counting bars on the badge**, never by reading the name.
 
-**Proporção:** 2:3 em tudo. Gere 832×1248 ou 1024×1536 e faça upscale. Ending card final precisa
-sair em 1.005 × 1.490 px.
+**Ratio:** 2:3 throughout. Generate 832×1248 or 1024×1536 and upscale. The final ending card must
+come out at 1,005 × 1,490 px.
 
 ---
 
-## 1. Tércio Vaz — o padrão de estilo
+## 1. Tércio Vaz — the style standard
 
-Comece por ele. O uniforme completo e o crachá laminado com uma barra estabelecem a régua
-inteira; todos os outros são variação disso.
+Start here. The full uniform and the laminated one-bar badge establish the entire ruler;
+everyone else is a variation on it.
 
 **Natural**
 ```
@@ -42,7 +42,7 @@ close-up bust portrait, face large in frame, three-quarter view, of a 19-year-ol
 
 ## 2. Bento Aguiar
 
-Mesmo uniforme, crachá de papel. O contraste com o Tércio é o que ensina a régua ao olho.
+Same uniform, paper badge. The contrast with Tércio is what teaches the ruler to the eye.
 
 **Natural**
 ```
@@ -58,7 +58,7 @@ close-up bust portrait, face large in frame, three-quarter view, of a short 15-y
 
 ## 3. Quina
 
-Sem uniforme nenhum. É a primeira imagem que mostra que existe vida fora da régua.
+No uniform at all. The first image showing there is life outside the ruler.
 
 **Natural**
 ```
@@ -74,7 +74,7 @@ close-up bust portrait, face large in frame, three-quarter view, of a 21-year-ol
 
 ## 4. Ilda Corvelo
 
-Introduz o vinho da Primeira Chave e as quatro barras.
+Introduces First Key wine and the four bars.
 
 **Natural**
 ```
@@ -90,7 +90,7 @@ close-up bust portrait, face large in frame, three-quarter view, of a 23-year-ol
 
 ## 5. Onofre Lacerda
 
-Fecha a régua pelo topo: o crachá vazado.
+Closes the ruler from the top: the cut-out badge.
 
 **Natural**
 ```
@@ -104,10 +104,10 @@ close-up bust portrait, face large in frame, three-quarter view, of a 60-year-ol
 
 ---
 
-## 6. CAPA — Title Image
+## 6. COVER — Title Image
 
-Sem o rosto do protagonista. O mundo desta história é uma parede com uma lista, e a imagem que
-vende isso é a lista.
+No protagonist face. Genre convention is a character-forward cover, so this uses a backlit
+silhouette at the pit edge — correct for the genre and compatible with the no-face rule.
 
 **Natural**
 ```
@@ -121,7 +121,7 @@ cinematic key visual, a lone student seen from behind in near silhouette standin
 
 ---
 
-## 7. Ending card — A décima medição (SSR)
+## 7. Ending card — The Tenth Measurement (SSR) `required · 1005×1490`
 
 **Natural**
 ```
@@ -135,7 +135,7 @@ no humans focus, open drawer, stacks of paper, documents, two piles, blank form,
 
 ---
 
-## 8. Ending card — Desceram dois, subiram dois (R)
+## 8. Ending card — Two Went Down, Two Came Up (R) `required · 1005×1490`
 
 **Natural**
 ```
@@ -149,7 +149,7 @@ a freshly posted ranking sheet on a courtyard wall at seven in the morning, seen
 
 ---
 
-## 9. Ending card — O trimestre fecha (N)
+## 9. Ending card — The Term Closes (N) `required · 1005×1490`
 
 **Natural**
 ```
@@ -163,7 +163,7 @@ multiple people from behind, faceless, crowd, ranking board, new paper, crumpled
 
 ---
 
-## 10. Cena — Semana de realocação (turno 1)
+## 10. Scene — Reallocation Week (turn 1)
 
 **Natural**
 ```
@@ -177,7 +177,7 @@ pov, first person view, own hands, holding paper id badge, no stripes on badge, 
 
 ---
 
-## 11. Cena — O Registro lacra uma boca (turno 4)
+## 11. Scene — The Registry seals a mouth (turn 4)
 
 **Natural**
 ```
@@ -191,7 +191,7 @@ a narrow stone pit mouth in a back alley being sealed with fresh planks and an o
 
 ---
 
-## 12. Cena — O anúncio da vaga (turno 9–10)
+## 12. Scene — The slot is announced (turns 9-10)
 
 **Natural**
 ```
@@ -205,7 +205,7 @@ a small official notice freshly pinned beside a huge ranking board, a 19-year-ol
 
 ---
 
-## 13. Cena — A Primeira Chave suspende as descidas (turno 15)
+## 13. Scene — The First Key suspends descents (turn 15)
 
 **Natural**
 ```
@@ -219,9 +219,9 @@ a woman in a wine-red deep-descent coat with a chest harness standing at a pit m
 
 ---
 
-## Sem imagem, de propósito
+## No image, deliberately
 
-**A aferição obrigatória do turno 12 não tem imagem.** É o evento em que o aparelho não marca
-nada no Bento — o segredo 1 abrindo. Qualquer imagem dessa cena, mesmo enquadrada só na fila ou
-no aparelho, corre o risco de o jogador ler antes de jogar. É o momento mais forte do arco e
-ele não pode chegar pela galeria.
+**The mandatory assay on turn 12 has no image.** It is the event where the apparatus marks
+nothing on Bento — secret 1 opening. Any image of that scene, even framed only on the queue or on
+the apparatus, risks the player reading it before playing. It is the strongest moment in the arc
+and it must not arrive through the gallery.

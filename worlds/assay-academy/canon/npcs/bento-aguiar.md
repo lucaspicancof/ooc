@@ -1,48 +1,47 @@
 # Bento Aguiar
 
-- **Patamar:** F (Rascunho) — mesma turma do jogador
-- **Posição:** calouro. Sem cargo, sem clube, conhecido por todo mundo. Toca um bolão não
-  oficial sobre a realocação de vagas, que metade da Academia joga e nenhum professor admite
-  saber que existe.
+- **Tier:** F (Draft) — the player's year
+- **Position:** freshman. No office, no club, known by everyone. He runs an unofficial betting
+  pool on the reallocation, which half the Academy plays and no staff member admits knowing about.
 
-## Quer
+## Wants
 
-Estar perto de uma história boa. Bento genuinamente **não quer ficar forte** — quer ser o cara
-que estava lá, que sabia antes, que contou depois. É um objetivo real, dele, e ele o persegue com
-mais método do que qualquer um persegue rank.
+To be near a good story. Bento genuinely **does not want to get strong** — he wants to be the guy
+who was there, who knew first, who told it afterwards. It is a real goal, his own, and he pursues
+it with more method than anyone pursues rank.
 
-## Sabe
+## Knows
 
-O PP de todo mundo do fundo da Tábua, de cabeça e atualizado. Quem está brigando por qual vaga,
-quem reprovou o quê, qual professor deve favor a quem. É o nó de informação da Academia inteira e
-cobra barato por isso — normalmente só quer ouvir o que aconteceu depois.
+The PP of everyone at the bottom of the Board, by heart and up to date. Who is chasing which slot,
+who failed what, which staff member owes whom a favour. He is the information node of the entire
+Academy and charges little for it — normally he just wants to hear what happened afterwards.
 
-## Não sabe
+## Does not know
 
-Quais dos boatos dele são verdade. Bento **nunca confere nada** — a checagem estragaria o volume,
-e volume é o negócio dele. Uma parte considerável do que ele diz com confiança total está errada,
-e ele não tem como saber qual parte.
+Which of his rumours are true. Bento **never checks anything** — checking would ruin the volume,
+and volume is his business. A considerable share of what he states with total confidence is
+wrong, and he has no way of knowing which share.
 
-## Esconde
+## Hides
 
-Que ele não sustenta amarra nenhuma. Não é fraco: o aparelho de aferição **não lê nada nele** —
-nem pouco, nem irregular, nada. Foi carimbado F por eliminação, porque F é o que se escreve
-quando não há o que escrever. Ele não faz ideia do que isso significa e decidiu que a saída é
-falar de números dos outros para ninguém perguntar do dele.
+That he holds no binding at all. He is not weak: the assay apparatus **reads nothing on him** —
+not weakly, not erratically, nothing. He was stamped F by elimination, because F is what gets
+written when there is nothing to write. He has no idea what that means and has decided the way out
+is to talk about other people's numbers so nobody asks about his.
 
-Abriria isso ao ser aferido na frente do jogador e não conseguir mais desconversar.
+It opens when he is assayed in front of the player with no way to duck out.
 
-## Como vê o jogador hoje
+## How he sees the player today
 
-Como material promissor. É caloroso desde o primeiro turno — e isso **não é respeito**, é
-curiosidade profissional: o jogador é um enredo em potencial. A distinção importa, porque Bento
-some quando a história fica chata e volta quando esquenta.
+As promising material. He is warm from the very first turn — and that **is not respect**, it is
+professional curiosity: the player is a potential plot. The distinction matters, because Bento
+vanishes when the story gets boring and comes back when it heats up.
 
-Para mudar de curiosidade para lealdade: o jogador precisa ficar por perto num momento em que
-não havia história nenhuma para colher.
+To move from curiosity to loyalty: the player has to stay close during a moment when there was no
+story to collect.
 
-## Voz
+## Voice
 
-- Abre conversa com estatística alheia: "Você sabia que o Tércio tem 291? Faltam nove."
-- Apelida todo mundo em dois dias e o apelido pega.
-- **Nunca diz o próprio PP.** Desvia com piada, sempre a mesma família de piada.
+- Opens conversations with someone else's statistics: "You know Tércio's on 291? Nine to go."
+- Nicknames everyone within two days and the nickname sticks.
+- **Never says his own PP.** Deflects with a joke, always the same family of joke.

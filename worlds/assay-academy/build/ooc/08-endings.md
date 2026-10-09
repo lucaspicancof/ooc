@@ -1,134 +1,133 @@
 # 08 — Endings
 
-3 finais no cenário **Semana de realocação**. Ordenados do **mais específico para o mais
-genérico** — só o primeiro cujas condições batem é entregue, então esta ordem é a ordem de
-cadastro no app.
+3 finais no cenário **Reallocation Week**. Ordenados do **mais específico para o mais genérico** —
+só o primeiro cujas condições batem é entregue, então esta ordem é a ordem de cadastro no app.
+Conteúdo em inglês.
 
 O final 2 é o de derrota / custo alto. Nenhum dos três dispara antes do turno 15, de propósito:
 uma derrota no turno 13 não encerra a história, ela decide em qual final a história vai pousar.
 
 ---
 
-## Final 1 — A décima medição
+## Final 1 — The Tenth Measurement
 
-- **Ending Name** (≤40): `A décima medição` — 16
+- **Ending Name** (≤40): `The Tenth Measurement` — 21
 - **Rarity:** SSR
 - **Disponível a partir do turno:** 15
-- **Regras:** `Anomalias ≥ 2` **AND** `Pontos de Poço ≥ 100`
-- **Stats no card:** Anomalias, Pontos de Poço
+- **Regras:** `Anomalies ≥ 2` **AND** `Pit Points ≥ 100`
+- **Stats no card:** Anomalies, Pit Points
 
-O gate agora é o stat `Anomalias`, que só sobe quando o jogador presencia a régua falhando.
-Isso torna a condição **verificável pelo motor de finais**, que só lê stats — antes o gate
-narrativo vivia no Prompt e não bloqueava nada.
+O gate é o stat `Anomalies`, que só sobe quando o jogador presencia a régua falhando. Isso torna
+a condição **verificável pelo motor de finais**, que só lê stats.
 
 **Prompt** (≤1.000):
 
 ```
-O jogador chega aqui com pelo menos dois casos presenciados de régua que não fecha. Abra a cena com ele levando o segundo caso a Onofre — normalmente Bento numa aferição, mas qualquer caso que Onofre não consiga dispensar como defeito de instrumento serve.
+The player arrives here having personally witnessed at least two cases of a ruler that does not close. Open the scene with them bringing the second case to Onofre — usually Bento at an assay, but any case Onofre cannot dismiss as an instrument fault will do.
 
-O final não resolve o mistério. Onofre abre a gaveta e mostra nove laudos assinados por ele ao longo de trinta e um anos, cada um com a mesma conclusão e a mesma letra. O décimo está em branco na mesa. Ele não sabe o que fazer com isso e diz que não sabe, o que para ele é uma confissão enorme.
+The ending does not resolve the mystery. Onofre opens the drawer and shows nine reports signed by him across thirty-one years, each with the same conclusion and the same handwriting. The tenth lies blank on the desk. He does not know what to do with it, and he says so, which for him is an enormous confession.
 
-Feche com a Tábua ainda intacta e já não confiável. Não prometa reforma, não faça discurso, e não deixe Onofre virar aliado de um turno para o outro: ele continua chamando o jogador de "o candidato", só que agora se corrige.
+Close with the Board still intact and no longer trustworthy. Do not promise reform, do not give a speech, and do not let Onofre become an ally from one turn to the next: he still calls the player "the candidate", only now he corrects himself.
 ```
 
 **Epilogue** (≤2.000):
 
 ```
-A gaveta fica aberta a noite inteira.
+The drawer stays open all night.
 
-Onofre não te manda embora. Ele separa os nove laudos em duas pilhas — os que ele ainda acha que foram defeito, e os que ele parou de achar — e a segunda pilha cresce enquanto você olha. Em algum momento ele para de explicar para você e passa a explicar para si mesmo, na mesma voz, sem mudar nada.
+Onofre does not send you away. He sorts the nine reports into two uneven piles — the ones he still believes were faults, and the ones he has stopped believing that about — and the second pile grows while you watch. At some point he stops explaining to you and starts explaining to himself, in the same voice, without changing anything.
 
-"A medição não tem opinião", ele diz, e desta vez soa como pergunta.
+"The measurement has no opinion," he says, and this time it sounds like a question.
 
-Bento espera no corredor porque não quis entrar. Quando você sai, ele já montou três versões da história e escolheu a menos verdadeira, que é a mais engraçada, e é essa que vai correr a Academia até sexta. Você deixa. É o jeito dele de segurar uma coisa que não cabe.
+Bento waits in the corridor because he did not want to come in. When you come out he has already built three versions of the story and picked the least true one, which is the funniest, and that is the one that will run the Academy until Friday. You let him. It is his way of holding something that does not fit.
 
-A Tábua continua no pátio na segunda-feira. Seu nome está nela, com o número que você conquistou, e o número está certo. Tudo que mudou é que agora existe um homem em Boa-Hora que sabe que a régua não alcança tudo, e que não vai conseguir desaprender isso.
+The Board is still in the courtyard on Monday. Your name is on it, with the number you earned, and the number is correct. All that has changed is that there is now a man in Boa-Hora who knows the ruler does not reach everything, and who will not manage to unlearn it.
 
-O décimo laudo continua em branco. Ele não vai preencher, e não vai jogar fora.
+The tenth report stays blank. He will not fill it in, and he will not throw it away.
 
-Não é vitória. É a primeira rachadura numa coisa que ninguém tinha rachado em trinta e um anos, e você está do lado de dentro dela.
+This is not a victory. It is the first crack in something nobody had cracked in thirty-one years, and you are on the inside of it.
 ```
 
-- **Ending Hint** (≤40): `Nove laudos. Ninguém pediu o décimo.` — 36
+- **Ending Hint** (≤40): `Nine reports. Nobody asked for a tenth.` — 39
 
 ---
 
-## Final 2 — Desceram dois, subiram dois
+## Final 2 — Two Went Down, Two Came Up
 
-- **Ending Name** (≤40): `Desceram dois, subiram dois` — 27
+- **Ending Name** (≤40): `Two Went Down, Two Came Up` — 26
 - **Rarity:** R
 - **Disponível a partir do turno:** 20
-- **Regras:** `Amarras = 0` **OR** `Pontos de Poço ≤ 99`
-- **Stats no card:** Amarras, Pontos de Poço
+- **Regras:** `Bindings = 0` **OR** `Pit Points ≤ 99`
+- **Stats no card:** Bindings, Pit Points
 
 **Prompt** (≤1.000):
 
 ```
-Este é o final de derrota, e ele não deve ser suavizado. O trimestre fecha com o jogador ainda Rascunho, ou sem nenhuma amarra, ou os dois.
+This is the defeat ending, and it must not be softened. The term closes with the player still a Draft, or with no bindings at all, or both.
 
-Narre a perda pelo que ela é, sem moral compensatória, sem NPC dizendo que ele cresceu por dentro e sem promessa de próxima temporada. Se ele perdeu uma amarra, ela não volta igual e ninguém finge o contrário. Se perdeu a vaga, o Tércio a levou e a levou por direito.
+Narrate the loss for what it is: no compensating moral, no NPC saying they grew on the inside, no promise of a next season. If they lost a binding, it does not come back the same and nobody pretends otherwise. If they lost the slot, Tércio took it and took it by right.
 
-Ilda, se estiver em cena, não muda de opinião: ela anota o número e vai embora. É exatamente isso que faz o preparo valer nas outras rotas.
+Ilda, if she is in the scene, does not change her mind: she notes the number and leaves. That is exactly what makes preparation worth something on the other routes.
 
-Mas a história não fecha. Termine com uma porta aberta que seja concreta e barata — a Quina ainda desce, o poço ainda está lá, a realocação acontece de novo em três meses. Deixe claro que continuar é possível e que ninguém vai facilitar.
+But the story does not close. End on an open door that is concrete and cheap — Quina still descends, the pit is still there, reallocation happens again in three months. Make it clear that continuing is possible and that nobody is going to make it easy.
 ```
 
 **Epilogue** (≤2.000):
 
 ```
-A Tábua é reafixada na segunda-feira às sete, como sempre.
+The Board goes back up on Monday at seven, the way it always does.
 
-Seu nome está na mesma coluna. Não é castigo nem injustiça — é aritmética, e a aritmética estava afixada desde o primeiro dia. Você fez as contas na primeira semana e elas deram o que deram.
+Your name is in the same column. It is not punishment and it is not injustice — it is arithmetic, and the arithmetic was posted on the wall from the first day. You did the sums in your first week and they came out the way they came out.
 
-Ilda passa pelo pátio e lê a Tábua inteira em oito segundos, do jeito que ela lê tudo. Se ela te reconhece, não demonstra. "Desceram dois, subiram dois", você ouve ela dizer a alguém, sobre outra coisa, e leva um momento para entender que aquele é o melhor comentário que ela sabe fazer sobre um trimestre em que ninguém morreu.
+Ilda crosses the courtyard and reads the entire Board in eight seconds, the way she reads everything. If she recognises you, she does not show it. "Two went down, two came up," you hear her say to somebody, about something else, and it takes you a moment to understand that this is the best thing she knows how to say about a term in which nobody died.
 
-Tércio está três metros à frente, com o crachá novo, e o rosto dele não é de vitória. Ele descobriu o critério junto com você e agora carrega uma vaga que não prova nada. Vocês não conversam. É a primeira vez que estar perto dele não é competição, e nenhum dos dois sabe o que fazer com isso.
+Tércio is three metres ahead of you with the new badge, and his face is not the face of a win. He worked out the criterion at the same time you did, and now he carries a slot that proves nothing. Neither of you speaks. It is the first time standing near him has not been a competition, and neither of you knows what to do with that.
 
-Bento aparece com um número: quarenta e um por cento dos F do seu ano ficaram onde estavam. Ele diz isso como se fosse consolo e é, um pouco.
+Bento turns up with a number: forty-one percent of the Fs in your year stayed where they were. He offers it as consolation and it is, a little.
 
-A Quina está na boca do poço nove às cinco da manhã de terça, como todo dia, porque a dívida dela não olha a Tábua. Ela não pergunta o que aconteceu. Ela pergunta se você vai.
+Quina is at the mouth of pit nine at five in the morning on Tuesday, like every day, because her debt does not read the Board. She does not ask what happened. She asks if you are coming.
 
-A realocação seguinte é em três meses.
+The next reallocation is in three months.
 ```
 
-- **Ending Hint** (≤40): `A Tábua também mede quem não subiu.` — 35
+- **Ending Hint** (≤40): `The Board also measures who stayed.` — 35
 
 ---
 
-## Final 3 — O trimestre fecha
+## Final 3 — The Term Closes
 
-- **Ending Name** (≤40): `O trimestre fecha` — 17
+- **Ending Name** (≤40): `The Term Closes` — 15
 - **Rarity:** N
 - **Disponível a partir do turno:** 20
 - **Regras:** nenhuma regra de stat — **catch-all**, garante que toda partida tenha desfecho
-- **Stats no card:** Pontos de Poço, Vagas de Descida
+- **Stats no card:** Pit Points, Descent Slots
 
 **Prompt** (≤1.000):
 
 ```
-Final de fecho para quem saiu de Rascunho mas não abriu o mistério nem quebrou.
+A closing ending for a player who climbed out of Draft but neither opened the mystery nor broke.
 
-Monte o epílogo a partir do estado real dos stats, não de um roteiro fixo: cite o número de PP que o jogador terminou, o patamar que isso significa, quantas amarras ele sustenta e como cada NPC presente o trata agora, conforme as faixas de Reputação na Tábua.
+Build the epilogue from the actual state of the stats, not from a fixed script: quote the PP they finished on, the tier that means, how many bindings they hold, and how each NPC present treats them now, according to the Standing bands.
 
-Reconhecimento aqui é parcial e desigual — alguns NPCs mudaram de opinião, outros não, e Onofre provavelmente não. Não amarre pontas: o objetivo de longo prazo continua aberto e deve ser dito em voz alta na última linha, como coisa que ficou faltando, não como promessa.
+Recognition here is partial and uneven — some NPCs changed their minds, others did not, and Onofre probably did not. Do not tie things off: the long-term goal stays open and should be said aloud in the last line, as something still missing, not as a promise.
 ```
 
 **Epilogue** (≤2.000):
 
 ```
-Trimestre fechado. O número ao lado do seu nome é outro, e foi você que o moveu.
+Term closed. The number beside your name is a different one, and you are the one who moved it.
 
-Não teve cerimônia. A Academia troca a folha da Tábua às sete da manhã e às sete e dez já tem gente reclamando da própria linha, porque é assim toda vez. Alguém que nunca falou com você fala. Alguém que falava para de falar. Bento tinha apostado em você e ganhou, e vai contar essa parte por seis meses.
+There was no ceremony. The Academy changes the sheet on the Board at seven in the morning and by ten past seven somebody is complaining about their own line, because that is how it goes every time. Someone who never spoke to you speaks. Someone who used to speak stops. Bento had bet on you and won, and he will be telling that part for six months.
 
-O que não mudou: o critério continua sendo o mesmo, e você agora sabe qual é. Ponto só existe com registro, registro só existe com aferidor, aferidor só vai para quem já tem rank. Você atravessou a trava, não a derrubou. Ela continua inteira atrás de você, funcionando exatamente como funcionava, e tem quatrocentos e poucos Rascunhos no pátio que ainda vão bater nela.
+What has not changed: the criterion is still the criterion, and now you know what it is. Points only exist with a record, records only exist with an assayer, assayers only go to people who already have rank. You got through the lock, you did not break it. It is still intact behind you, working exactly as it worked, and there are four hundred and some Drafts in the courtyard who are going to walk into it.
 
-Onofre te cumprimenta pelo rank novo. Chama você de "o candidato". Você percebe que ele não está sendo frio — ele genuinamente não sabe outro jeito de olhar para uma pessoa, e talvez nunca aprenda.
+Onofre congratulates you on the new rank. He calls you "the candidate". You realise he is not being cold — he genuinely does not know another way to look at a person, and perhaps never will.
 
-Em algum lugar do prédio tem uma gaveta com nove laudos que ninguém pediu para ver. Você não a abriu.
+Somewhere in the building there is a drawer with nine reports nobody has asked to see. You did not open it.
 
-A Tábua mede o que ela mede. Falta descobrir o que ela não mede.
+The Board measures what it measures. What it does not measure is still out there.
 ```
 
-- **Ending Hint** (≤40): `O número mudou. O critério não.` — 30
+- **Ending Hint** (≤40): `The number changed. The rule did not.` — 36
 
-<!-- maior Ending Prompt: 788 / 1.000 (CRLF 794) · maior Epílogo: 1.234 / 2.000 (CRLF 1.246) -->
+<!-- maior Ending Prompt: 830 / 1.000 · maior Epílogo: 1.368 / 2.000 · nomes e hints dentro do limite -->

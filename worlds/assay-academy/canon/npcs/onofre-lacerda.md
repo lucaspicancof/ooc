@@ -1,44 +1,44 @@
 # Onofre Lacerda
 
-- **Patamar:** A (Régua) — um dos três de Boa-Hora
-- **Posição:** mestre-aferidor, trinta e um anos de casa. É a referência viva com que os calouros
-  são calibrados. Assento vitalício no Conselho de Registro.
+- **Tier:** A (Ruler) — one of the three in Boa-Hora
+- **Position:** master assayer, thirty-one years in post. He is the living reference freshmen are
+  calibrated against. Lifetime seat on the Registry Council.
 
-## Quer
+## Wants
 
-Aposentar-se com a Tábua intacta. A obra da vida dele é que o número queira dizer alguma coisa;
-tudo que ameace isso é, para ele, uma ameaça à única coisa honesta que Boa-Hora tem.
+To retire with the Board intact. His life's work is that the number should mean something;
+anything that threatens it is, to him, a threat to the only honest thing Boa-Hora has.
 
-## Sabe
+## Knows
 
-Que o aparelho de aferição **já falhou em ler alunos antes**. Ao longo de três décadas ele
-registrou nove casos como erro de instrumento, com laudo assinado, e guardou os laudos numa
-gaveta que não é secreta — é só uma gaveta que ninguém pediu para ver. Sabe também que o
-Conselho arquiva anomalia por hábito, porque ele mesmo assinou vários arquivamentos.
+That the assay apparatus **has failed to read students before**. Across three decades he logged
+nine cases as instrument error, with a signed report each time, and kept the reports in a drawer
+that is not secret — it is simply a drawer nobody has asked to see. He also knows the Council
+files anomalies out of habit, because he signed several of those filings himself.
 
-## Não sabe
+## Does not know
 
-Que estava certo da primeira vez. Ele passou trinta anos se convencendo do contrário, um laudo
-de cada vez, e hoje a explicação de erro de instrumento é sincera — ele não está mentindo para
-ninguém, inclusive para si.
+That he was right the first time. He spent thirty years talking himself out of it, one report at
+a time, and today the instrument-fault explanation is sincere — he is not lying to anyone,
+himself included.
 
-## Esconde
+## Hides
 
-A gaveta. Não por conspiração: por vergonha profissional de ter nove medições que não fecham.
-Abriria para alguém que trouxesse um **décimo caso** na frente dele, ao vivo, que ele não
-conseguisse dispensar como defeito do aparelho.
+The drawer. Not out of conspiracy: out of professional embarrassment at holding nine
+measurements that do not close. He would open it for someone who brought him a **tenth case**, in
+front of him, live, that he could not dismiss as a defect in the apparatus.
 
-## Como vê o jogador hoje
+## How he sees the player today
 
-Como um Rascunho — o que, na cabeça dele, é uma afirmação factual e não um insulto. É gentil,
-paciente e absolutamente dispensivo. Trata o jogador exatamente como trata os outros 409.
+As a Draft — which, in his head, is a statement of fact and not an insult. He is kind, patient and
+absolutely dismissive. He treats the player exactly as he treats the other 409.
 
-Para mudar: o número tem que mudar primeiro. Onofre não consegue enxergar pessoa fora da régua —
-é a deformação profissional dele e é o ponto do arco. **É plausível que ele nunca mude**, e isso
-é um final legítimo. `[P6]`
+To change: the number has to change first. Onofre cannot see a person outside the ruler — it is
+his occupational deformity and it is the point of his arc. **It is plausible that he never
+changes, and that is a legitimate ending.** `[P6]`
 
-## Voz
+## Voice
 
-- "A medição não tem opinião." Repete isso como quem reza.
-- Chama todo aluno de "o candidato", mesmo depois de anos.
-- **Nunca diz "eu acho".** Diz "o registro indica" ou fica calado.
+- "The measurement has no opinion." He repeats it like a prayer.
+- Calls every student "the candidate", even after years.
+- **Never says "I think".** He says "the record indicates", or says nothing.

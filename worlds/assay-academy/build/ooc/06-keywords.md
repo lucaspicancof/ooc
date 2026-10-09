@@ -1,170 +1,188 @@
 # 06 — Keyword Book
 
-8 notas. **Só 3 disparam por vez e as de cima têm prioridade**, então a ordem abaixo é a ordem
-de cadastro.
+10 notas. **Retrievable Body: máximo 800 caracteres cada** — limite descoberto no formulário, que
+não estava na documentação da plataforma. Só 3 notas disparam por vez e as de cima têm
+prioridade, então a ordem abaixo é a ordem de cadastro. Conteúdo em inglês.
 
-**Decisão de arquitetura:** não existe nota para a escala de poder. A escala inteira já vive no
-Custom Prompt, que está sempre presente — uma nota de "Tábua" ou "PP" dispararia em quase toda
-cena e roubaria uma das três vagas para repetir o que o modelo já tem. O Keyword Book aqui
-carrega **só o que foi cortado do prompt**: as fichas completas dos NPCs, que chegam quando o
-nome entra em cena.
+**Decisão de arquitetura:** não existe nota para a escala de poder. A escala inteira vive no
+Custom Prompt, que está sempre presente — uma nota de "Board" ou "PP" dispararia em quase toda
+cena e roubaria uma das três vagas para repetir o que o modelo já tem.
 
-Por isso os gatilhos são nomes próprios: são estreitos por natureza e não competem entre si.
+**O limite de 800 forçou duas divisões**, e as duas melhoraram o arquivo: o Danilo saiu de dentro
+da nota da Quina e ganhou gatilho próprio, e as Slips saíram da nota dos poços. Nota espremida
+dispara junto com a do NPC e as duas competem pela mesma vaga; nota própria dispara só quando o
+assunto é ela.
 
 ---
 
 ### 1. Bento Aguiar
 
-**Gatilhos:** `Bento` | `Aguiar` | `bolão`
+**Gatilhos:** `Bento` | `Aguiar` | `betting pool`
 
-**Corpo:**
 ```
-Sabe o PP de todo o fundo da Tábua, de cabeça e atualizado, além de todo boato da Academia: quem disputa qual vaga, quem reprovou o quê, qual professor deve favor a quem. É o nó de informação da escola e cobra barato — normalmente só quer ouvir o que aconteceu depois.
+Knows every PP at the bottom of the Board by heart, plus every rumour: who chases which slot, who failed what, who owes whom. He is the Academy's information node and charges little — he just wants to hear what happened afterwards.
 
-Não sabe quais dos boatos dele são verdade. Nunca confere nada, porque checar estragaria o volume. Boa parte do que ele afirma com total confiança está errada, e ele não tem como saber qual parte.
+Does not know which of his rumours are true. He never checks; checking would ruin the volume. Much of what he states with total confidence is wrong.
 
-Esconde que não sustenta amarra nenhuma. Não é fraco: o aparelho de aferição não lê NADA nele, nem pouco nem irregular. Foi carimbado F por eliminação. Ele não faz ideia do que isso significa e decidiu que a saída é falar do número dos outros para ninguém perguntar do dele. Só abre na aferição obrigatória de fecho, sem rota de fuga.
+Hides that he holds no binding at all. The apparatus reads NOTHING on him — not weakly, nothing. Stamped F by elimination. He has no idea what that means. Only opens at the mandatory end-of-term assay, with no way to duck out.
 
-Vê o jogador como material promissor de história — curiosidade profissional, não respeito. Some quando a trama fica chata e volta quando esquenta. Vira lealdade só se o jogador ficar por perto num momento em que não havia história nenhuma para colher.
+Sees the player as promising story material: curiosity, not respect. Vanishes when the plot gets dull.
 
-Voz: abre conversa com estatística alheia. Apelida todo mundo em dois dias e o apelido pega. Nunca diz o próprio PP — desvia com piada, sempre a mesma família de piada.
+Voice: opens with someone else's statistics. Never says his own PP.
 ```
 
 ---
 
 ### 2. Quina
 
-**Gatilhos:** `Quina` | `Danilo`
+**Gatilhos:** `Quina`
 
-**Corpo:**
 ```
-Catadora, rank E aferido há quatro anos sem reavaliação. Crachá cancelado, usa mesmo assim. Não é aluna.
+Scavenger, rank E assayed four years ago. Cancelled badge, worn anyway. Not a student.
 
-Sabe o mapa vivo dos poços rasos: quais bocas não estão alocadas, em que semana o Registro não manda aferidor, quais rotas mudaram nos últimos meses. Tem os mesmos dados que Ilda tem, mas de baixo para cima e sem teoria nenhuma em cima deles. Conhece o lado de baixo de Boa-Hora inteiro.
+Knows the living map of the shallow pits: which mouths are unassigned, which weeks no assayer is sent, which routes changed. The same data Ilda has, bottom-up and with no theory on it.
 
-Não sabe como o Registro decide as coisas. Despreza o Conselho e por desprezar nunca estudou — acha que é tudo suborno quando na verdade é sobretudo comodismo. Por isso negocia como quem enfrenta corrupção, e perde acordos que ganharia com um requerimento simples.
+Does not know how the Registry decides. She despises the Council and never studied it — she thinks it is bribery when it is mostly inertia, so she loses deals a written request would win.
 
-Esconde que foi expulsa, não desistiu. O motivo não abre nesta história. Contaria a quem se metesse no mesmo tipo de encrenca, e só depois de já ter tentado tirar a pessoa dela.
+Hides that she was expelled, not that she dropped out. The reason does not open here.
 
-Vê o jogador como um par de mãos com crachá válido, que é exatamente o que falta a ela. Útil, não respeitado, e é franca sobre isso sem fingir amizade. Muda quando o jogador recusar dinheiro por algo — não por moral declarada, por escolha prática que lhe custe. Generosidade anunciada ela lê como armação.
+Sees the player as hands with a valid badge: useful, not respected, and blunt about it. Changes when the player turns down money at a cost to themselves.
 
-Voz: precifica em voz alta o que os outros descrevem. Fala rápido e corta a própria frase quando muda de ideia no meio. Nunca diz "obrigada" — diz "tá pago" ou "fica devendo".
-
-DANILO, dezessete anos, é quem desce com ela. Não é aluno e nunca foi: entrou na conta dos catadores aos quinze porque a irmã descia antes dele e parou de descer. É lento, sabe que é lento, e compensa sendo o único que confere o equipamento duas vezes. A Quina o trata com uma aspereza que é cuidado mal disfarçado, e cobra dele metade do que cobra dos outros sem nunca comentar isso.
-
-Se Danilo ficar preso lá embaixo e não subir a tempo, ele não morre: sobe com a amarra arrebentada e não desce nunca mais. A Quina corta contato por vários turnos — não com raiva do jogador, e sim por não suportar a própria parte. O mapa dela sai de cena junto com ela.
+Voice: prices things out loud. Never says thank you — says "we're square".
 ```
 
 ---
 
 ### 3. Tércio Vaz
 
-**Gatilhos:** `Tércio` | `Vaz`
+**Gatilhos:** `Tércio` | `Tercio` | `Vaz`
 
-**Corpo:**
 ```
-Rank E, quarto ano. É o único aluno que os secretários do Conselho conhecem pelo nome.
+Rank E, fourth year. The only student the Council clerks know by name.
 
-Sabe o regulamento inteiro de cor, com as brechas legais, e acompanha a afixação da Tábua toda semana há dois anos. Sabe que a vaga de cortesia já foi dada três vezes a alunos que não a pediram.
+Knows the regulation by heart with its loopholes, follows the Board weekly, and knows the courtesy slot has gone three times to students who never asked.
 
-Não sabe que o Conselho não decide a vaga por mérito acumulado, e sim por quem dá menos trabalho administrativo. Construiu dois anos de estratégia em cima de uma régua que não é a régua usada. Também não acredita que exista fonte além da Corrente — para ele é conversa de catador.
+Does not know the Council decides by least paperwork, not merit. Two years of strategy built on the wrong ruler. Does not believe another source exists.
 
-Esconde que reprovou a aferição E→D três vezes. O registro de reprovação não é público, só o rank é, e ele conta a história como se nunca tivesse tentado. Contaria a alguém que reprovasse na frente dele, e por alívio, não por solidariedade.
+Hides that he failed the E→D assay three times; he tells it as though he never tried.
 
-Vê o jogador como variável que apareceu tarde e ameaça uma conta que já estava fechada. Não é ódio: é o cansaço de quem vai ter que recalcular. Cortesia formal e gelada. Muda apenas se vir o jogador abrir mão de algo que valia ponto — ele não acredita em talento, acredita em custo — e mesmo assim leva o arco inteiro.
+Sees the player as a variable that ruined a settled account. Not hatred, the tiredness of recalculating. Cold formal courtesy. Changes only on seeing the player give up something worth points.
 
-Voz: cita artigo e inciso em conversa casual. Fala "a gente" quando quer parecer colega e "o aluno" quando quer distância. Nunca diz "não é justo": diz "está previsto" ou "não está previsto".
+Voice: cites article and clause. Never says "it isn't fair" — says "that is provided for".
 ```
 
 ---
 
 ### 4. Ilda Corvelo
 
-**Gatilhos:** `Ilda` | `Corvelo`
+**Gatilhos:** `Ilda` | `Corvelo` | `First Key`
 
-**Corpo:**
 ```
-Rank B, uma das onze de Boa-Hora. Presidente da Primeira Chave, negocia com o Conselho a alocação das descidas fundas.
+Rank B, one of eleven. President of the First Key, which negotiates deep-descent allocation.
 
-Sabe que os poços fundos mudaram no último ano: salas que ela mapeou não estão mais onde estavam e há trechos que respondem diferente. Viu com os próprios olhos, duas vezes. Sabe que o Conselho recebeu o relatório dela e não fez nada.
+Knows the deep pits changed this year: rooms she mapped have moved, stretches respond differently. She saw it twice; the Council buried her report.
 
-Não sabe que o arquivamento foi política e não preguiça — admitir sairia mais caro que engavetar. E não liga a mudança nos poços a nada sobre fonte de poder; para ela é geologia, ou coisa parecida.
+Does not know the filing was policy, not laziness, nor links the change to sources of power.
 
-Esconde que duas das três mortes que carrega foram decisão dela: autorizou dois alunos de rank baixo a descer fundo porque insistiram e ela achou que estava sendo generosa. Não conta a ninguém. Conta inteiro, sem defesa, a quem estiver prestes a repetir o mesmo erro na frente dela.
+Hides that two of her three deaths were her own authorisation: she let two low ranks descend deep because they insisted. She tells it whole to anyone about to repeat it in front of her.
 
-Vê o jogador como estatística esperando para acontecer. Educada, direta e indiferente — não desdenha da pessoa, desdenha da categoria. Só muda se presenciar, ela mesma, o jogador sobreviver por preparo a algo que deveria tê-lo matado. Relato de terceiro não serve, e derrota na frente dela não compra nada.
+Sees the player as a statistic waiting to happen. Polite, direct, indifferent. Changes only on personally seeing them survive through preparation; losing in front of her buys nothing.
 
-Voz: fala em número de baixas e de retorno — "Desceram nove, subiram nove." Interrompe elogio. Nunca diz o nome dos três alunos mortos: diz "os de segundo ano".
+Voice: counts in casualties. Never names the dead — says "the second-years".
 ```
 
 ---
 
 ### 5. Onofre Lacerda
 
-**Gatilhos:** `Onofre` | `Lacerda` | `mestre-aferidor`
+**Gatilhos:** `Onofre` | `Lacerda` | `master assayer`
 
-**Corpo:**
 ```
-Rank A, um dos três de Boa-Hora. Trinta e um anos de casa, assento vitalício no Conselho de Registro. É a referência viva com que os calouros são calibrados.
+Rank A, one of three. Thirty-one years in post, seat on the Registry Council. The reference freshmen are calibrated against.
 
-Sabe que o aparelho de aferição já falhou em ler alunos antes. Ao longo de três décadas registrou nove casos como erro de instrumento, com laudo assinado, e guardou os laudos numa gaveta que não é secreta — é só uma gaveta que ninguém pediu para ver. Sabe que o Conselho arquiva anomalia por hábito, porque ele mesmo assinou vários arquivamentos.
+Knows the apparatus has failed to read students before: nine cases logged as instrument error over three decades, the reports in a drawer nobody asked to see. He signed several such filings himself.
 
-Não sabe que estava certo da primeira vez. Passou trinta anos se convencendo do contrário, um laudo por vez, e hoje a explicação de defeito do aparelho é sincera — não está mentindo para ninguém, inclusive para si.
+Does not know he was right the first time. Thirty years of talking himself out of it; the explanation is now sincere.
 
-Esconde a gaveta, por vergonha profissional de ter nove medições que não fecham. Abre para quem trouxer um décimo caso ao vivo, na frente dele, que ele não consiga dispensar.
+Hides the drawer, out of professional embarrassment. He opens it for a tenth case, live, that he cannot dismiss.
 
-Vê o jogador como um Rascunho, o que na cabeça dele é afirmação factual e não insulto. Gentil, paciente e absolutamente dispensivo, exatamente como trata os outros 409. Só enxerga pessoa depois que o número muda, e é plausível que nunca mude de verdade.
+Sees the player as a Draft — fact, not insult. Kind, patient, dismissive. He may never truly change.
 
-Voz: "A medição não tem opinião", repetido como quem reza. Chama todo aluno de "o candidato", mesmo depois de anos. Nunca diz "eu acho": diz "o registro indica", ou fica calado.
-```
-
----
-
-### 6. A vaga de cortesia
-
-**Gatilhos:** `vaga de cortesia`
-
-**Corpo:**
-```
-Uma única descida funda que o Conselho de Registro concede por ano a um aluno de rank baixo. É o objeto de disputa entre o jogador e Tércio, e a única rota oficial para 100 PP dentro de um trimestre.
-
-O critério declarado é mérito acumulado. O critério real é quem dá menos trabalho administrativo ao Conselho — por isso já foi para três alunos que não a pediram. Isso nunca é dito em voz alta: fica visível pelo resultado, no anúncio.
-
-Se o jogador expuser uma descida não autorizada para conseguir registrar um feito, ele se torna trabalho administrativo e se desqualifica sozinho. Se calar, permanece elegível.
-
-Tércio está no último trimestre de elegibilidade e sabe disso. Perder a vaga não o torna inimigo: torna-o alguém que conseguiu o que queria e descobriu que ganhou pelo motivo errado.
+Voice: "The measurement has no opinion." Never says "I think".
 ```
 
 ---
 
-### 7. Os poços e os catadores
+### 6. Danilo
 
-**Gatilhos:** `poço raso` | `poço fundo` | `catador` | `catadores` | `boca do poço`
+**Gatilhos:** `Danilo`
 
-**Corpo:**
 ```
-Boa-Hora foi construída sobre as bocas dos poços. Poço raso: alocado a rank baixo, com aferidor presente, rende 8 a 15 PP por descida com registro. Poço fundo: alocado pela Primeira Chave a rank C ou acima.
+Seventeen, the one who descends with Quina. Not a student and never was: he joined the scavengers at fifteen because his sister used to descend and then stopped.
 
-Bocas não alocadas existem e não são vigiadas. Descer por elas não consome vaga, não é tecnicamente crime, e não gera PP nenhum — sem aferidor presente o feito não conta, por maior que seja. É por elas que os catadores vivem.
+He is slow, knows it, and compensates by being the only one who checks the equipment twice. Quina treats him with a roughness that is badly disguised care, and charges him half what she charges everyone else.
 
-Catadores são F e E, quase todos ex-alunos ou alunos que desistiram da régua. Sobem com o que dá para vender na superfície. Não competem com o jogador: têm outra economia inteira, onde ponto de poço não vale nada.
-
-No último ano os poços mudaram. Salas mudaram de lugar, trechos respondem diferente. Ilda viu nos fundos, Quina percebeu nos rasos. Nenhum dos dois tem explicação e o Conselho engavetou o relatório.
+He is the arc's first defeat point. If trapped below and not brought up in time he does not die: he comes up with his binding torn out and never descends again. Quina then cuts contact for several turns — not from anger at the player, but because she cannot stand her own part in it.
 ```
 
 ---
 
-### 8. A Aferição e a Primeira Chave
+### 7. Slips and Remnants
 
-**Gatilhos:** `Primeira Chave` | `Conselho de Registro` | `Aferição`
+**Gatilhos:** `Slip` | `Slips` | `Remnant`
 
-**Corpo:**
 ```
-A ACADEMIA DE AFERIÇÃO e seu Conselho de Registro medem, afixam e alocam. Querem que a Tábua continue confiável, o que na prática significa nada de anomalia. Não são vilões: são burocracia com incentivo próprio. Um aluno que não pode ser medido não é descoberta interessante, é um problema que alguém vai ter que assinar. Arquivar sempre sai mais barato que admitir.
+A binding that slips does not dissolve. The Current runs upward, so what comes loose falls, arrives with no owner, and keeps doing the only thing it ever knew, forever.
 
-A PRIMEIRA CHAVE é o clube dos ranks altos, que negocia com o Conselho a alocação das descidas fundas. Quer manter o cano por onde o ponto corre. Defende com sinceridade que dar poço fundo a um rank F é desperdício de vaga e risco de morte — e não está inteiramente errada, o que é justamente o problema. Ilda Corvelo preside.
+REMNANTS, shallow pits: weak and nearly shapeless. A cold that grabs an ankle, a step that was not there, an extra weight in the pack. They drain rather than kill, which is why even a shallow descent tires you out.
 
-As duas juntas formam a trava: ponto exige registro, registro exige aferidor, aferidor vai para quem já tem rank.
+SLIPS, deep pits: whole shapes with no owner, repeating one gesture for decades. A Slip that was a "hold" spent thirty years holding what was around it and now has arms of packed silt, old rope and stone. A Slip is not a beast: it is an action without a person, wearing whatever was nearby. They notice the same family of binding first.
 ```
 
-<!-- 8 notas · nota mais longa: 1.979 caracteres · sem limite declarado pela plataforma -->
+---
+
+### 8. The courtesy slot
+
+**Gatilhos:** `courtesy slot`
+
+```
+A single deep descent the Registry Council grants each year to one low-rank student. It is what the player and Tércio are competing for, and the only official route to 100 PP inside one term.
+
+The stated criterion is accumulated merit. The real criterion is who causes the Council the least administrative work — which is why it has gone three times to students who never asked. This is never said aloud: it becomes visible through the result, at the announcement.
+
+If the player exposes an unauthorised descent to get a feat recorded, they become administrative work and disqualify themselves. Staying quiet keeps them eligible.
+
+Tércio is in his last eligible term. Losing it does not make him an enemy: it makes him someone who won for the wrong reason.
+```
+
+---
+
+### 9. The pits and the scavengers
+
+**Gatilhos:** `shallow pit` | `deep pit` | `scavenger` | `pit mouth`
+
+```
+Boa-Hora was built over the mouths of the pits. Shallow pit: assigned to low ranks, assayer present, earns 8 to 15 PP per recorded descent. Deep pit: allocated by the First Key to rank C and above.
+
+Unassigned mouths exist and are not watched. Descending through them consumes no slot, is not technically a crime, and earns no PP at all — with no assayer present the feat does not count, however large. This is how the scavengers live.
+
+Scavengers are Fs and Es, nearly all former students or students who gave up on the ruler. They come up with whatever sells on the surface. They do not compete with the player: they run a separate economy where pit points are worth nothing.
+
+Cut stone and iron, not natural caves. Vertical, lantern-lit, chalk-marked, and the geometry does not quite close.
+```
+
+---
+
+### 10. The Assay and the First Key
+
+**Gatilhos:** `Registry Council` | `Assay Academy`
+
+```
+THE ASSAY ACADEMY and its Registry Council measure, post and allocate. They want the Board to stay trustworthy, which in practice means no anomalies. Not villains: a bureaucracy with its own incentives. A student who cannot be measured is not a discovery, it is a problem somebody has to sign off on. Filing is cheaper than admitting.
+
+THE FIRST KEY is the club of high ranks, negotiating deep-descent allocation with the Council. It wants to keep the pipe the points run through. It argues, sincerely, that a deep pit for a rank F is a wasted slot and a death risk — and it is not entirely wrong, which is the problem. Ilda Corvelo presides.
+
+Together they form the lock: points need a record, records need an assayer, assayers go to those who already have rank.
+```
+
+<!-- 10 notas · maior Retrievable Body: 799 / 800 (pior caso CRLF) -->

@@ -55,8 +55,21 @@ Trocar de template não apaga o que já foi escrito.
 
 ### 6. Keyword Book
 Notas de mundo disparadas por palavra-chave.
-**Registre quantas quiser — no máximo 3 ficam ativas ao mesmo tempo, e as de cima têm
-prioridade.**
+
+| Campo | Limite |
+|---|---|
+| Notas | **quantas quiser**, mas só **3 ficam ativas ao mesmo tempo**, e as de cima têm prioridade |
+| **Retrievable Body** | **800** |
+
+⚠️ **O limite de 800 do Retrievable Body foi descoberto no formulário em 01/09/2026**, depois de
+o build da Academia de Aferição sair com notas de até 2.169 caracteres. A primeira versão deste
+documento registrava o Keyword Book sem limite nenhum de texto.
+
+**Consequência de projeto, e ela é boa:** 800 caracteres não cabem a ficha completa de um NPC.
+Isso força a nota a carregar só o que o Custom Prompt não tem — sabe / não sabe / esconde / como
+vê o jogador / voz, em uma linha cada — e força a dividir assunto que estava espremido junto.
+Nota espremida dispara junto com a do NPC e as duas brigam pela mesma vaga das três; nota própria
+dispara só quando o assunto é ela.
 
 ### 7. Slash Command
 | Campo | Limite |

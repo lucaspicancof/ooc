@@ -147,7 +147,7 @@ Opcional no piloto. Pule se atrasar o teste.
 
 ---
 
-## 06 — Keyword Book `quantas quiser; 3 ativas por vez`
+## 06 — Keyword Book `quantas quiser; 3 ativas por vez; Retrievable Body ≤800 cada`
 
 Ordene por importância — as de cima têm prioridade quando várias disparam.
 

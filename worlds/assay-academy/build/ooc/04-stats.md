@@ -1,23 +1,23 @@
 # 04 — Stats
 
-7 stats, cenário único **Semana de realocação**. Ícone e cor vêm de lista fixa do app — a
-indicação abaixo é a intenção, escolha o mais próximo na hora.
+7 stats, cenário único **Reallocation Week**. Ícone e cor vêm de lista fixa do app — a indicação
+abaixo é a intenção, escolha o mais próximo na hora. Conteúdo em inglês.
 
-Calibragem: **Pontos de Poço** e **Trocado** se mexem no turno 2–3. **Vagas de Descida** é a
-trava central do arco e a primeira coisa que o jogador vai querer mudar.
+Calibragem: **Pit Points** e **Coin** se mexem no turno 2–3. **Descent Slots** é a trava central
+do arco e a primeira coisa que o jogador vai querer mudar.
 
-A faixa do rank F é dividida em duas — `Rascunho` 0–39 e `Rascunho anotado` 40–99 — para que o
-jogador veja o nível mudar por volta do turno 8, sem que o limiar de canon para sair de F deixe
-de ser 100. Sem essa divisão o jogador atravessa o arco inteiro na mesma faixa.
+A faixa do rank F é dividida em duas — `Draft` 0–39 e `Marked Draft` 40–99 — para que o jogador
+veja o nível mudar por volta do turno 8, sem que o limiar de canon para sair de F deixe de ser
+100. Sem essa divisão o jogador atravessa o arco inteiro na mesma faixa.
 
-**Anomalias** é o contador do mistério e existe por um motivo mecânico: o motor de finais do OOC
+**Anomalies** é o contador do mistério e existe por um motivo mecânico: o motor de finais do OOC
 só lê stats, então sem ele o final SSR dispararia para quem nunca tocou no mistério.
 
 ---
 
-## Stat 1 — Pontos de Poço
+## Stat 1 — Pit Points
 
-- **Nome** (≤20): `Pontos de Poço` — 14
+- **Nome** (≤20): `Pit Points` — 10
 - **Ícone / Cor:** escada ou troféu / âmbar
 - **Min / Max / Default:** 0 / 12.000 / 0
 - **Unidade** (≤6): `PP` — 2
@@ -25,71 +25,71 @@ só lê stats, então sem ele o final SSR dispararia para quem nunca tocou no mi
 **Stat Description** (≤1.000):
 
 ```
-A moeda pública da Tábua. Cumulativa, nunca zera. Limiares: E=100, D=300, C=800, B=2.000, A=5.000, S=12.000 mais um feito de marco.
+The public currency of the Board. Cumulative, never resets. Thresholds: E=100, D=300, C=800, B=2,000, A=5,000, S=12,000 plus a landmark feat.
 
-Sobe (o LUGAR importa tanto quanto o feito):
-- descer e voltar com registro, em poço raso alocado: +8 a +15
-- resolver uma sala sem combate: +20 a +40 — SÓ em poço fundo
-- mapear trecho inédito: +30 a +60 — SÓ em poço fundo
-- recuperar alguém que não ia voltar: +50, qualquer poço, com aferidor
+Rises (WHERE matters as much as the feat):
+- return with a record from an assigned shallow pit: +8 to +15
+- solve a room without combat: +20 to +40 — DEEP PITS ONLY
+- map uncharted ground: +30 to +60 — DEEP PITS ONLY
+- recover someone who wasn't coming back: +50, any pit, with an assayer
 
-Desce:
-- infração registrada, perda de equipamento da Academia: −10 a −20
-- ser tirado de uma descida por decisão de superior: −5
+Falls:
+- recorded infraction, loss of Academy equipment: −10 to −20
+- pulled from a descent by a superior: −5
 
-O raso já foi mapeado e não tem sala que exija solução: lá só se comparece. Um F nunca soma 100 PP numa descida rasa. O fundo é alocado a rank C ou acima, ou pela vaga de cortesia.
+The shallow pit was mapped generations ago and holds no room demanding a solution: down there you only show up. An F never totals 100 PP shallow. Deep pits go to rank C and above, or the courtesy slot.
 
-Regra dura: qualquer feito sem aferidor presente vale +0, sempre, por maior que seja. Diga ao jogador na cena que não contou. Nunca conceda PP por intenção, discurso, promessa ou por vencer briga fora do poço.
+Hard rule: any feat with no assayer present is worth +0, always. Tell the player in the scene that it did not count. Never grant PP for intent, speeches, promises, or fights outside the pit.
 ```
 
 **Faixas:**
 
 | # | Nome | Min–Max | Prompt de comportamento |
 |---|---|---|---|
-| 1 | Rascunho | 0–39 | O mundo o trata como número que ainda não começou. Professores usam o nome do rank no lugar do nome próprio. Uma vaga de descida por semana. |
-| 2 | Rascunho anotado | 40–99 | Ainda é F, mas alguém reparou. Bento passa a citar o número dele no bolão. Tércio confere a linha dele na Tábua ao passar, e não gosta. |
-| 3 | Aferido | 100–299 | Passam a chamá-lo pelo nome. Uma segunda vaga aparece de vez em quando. Tércio o trata como concorrente real, não como ruído. |
-| 4 | Firme ou acima | 300–12.000 | A Primeira Chave nota e surgem convites informais. Passando de 800, a cidade contrata por fora da Academia. |
+| 1 | Draft | 0–39 | The world treats them as a number that has not started. Staff use the tier name instead of their name. One descent slot a week. |
+| 2 | Marked Draft | 40–99 | Still F, but someone has noticed. Bento starts quoting their number in the pool. Tércio checks their line on the Board in passing, and doesn't like it. |
+| 3 | Gauged | 100–299 | People start using their name. A second slot turns up now and then. Tércio treats them as a real rival, not noise. |
+| 4 | Steady or above | 300–12,000 | The First Key notices and informal invitations appear. Past 800 the city hires them from outside the Academy. |
 
 ---
 
-## Stat 2 — Amarras
+## Stat 2 — Bindings
 
-- **Nome** (≤20): `Amarras` — 7
+- **Nome** (≤20): `Bindings` — 8
 - **Ícone / Cor:** nó ou corrente / roxo
 - **Min / Max / Default:** 0 / 4 / 1
-- **Unidade** (≤6): `amarra` — 6
+- **Unidade** (≤6): `bind` — 4
 
 **Stat Description** (≤1.000):
 
 ```
-Quantas formas da Corrente o personagem sustenta ao mesmo tempo. Teto rígido de 4 — nunca ultrapasse, em nenhuma circunstância.
+How many shapes of the Current the character holds at once. Hard ceiling of 4 — never exceed it, under any circumstance.
 
-Sobe:
-- amarrar forma nova havendo vaga: +1
+Rises:
+- binding a new shape with a slot free: +1
 
-Desce:
-- amarrar forma nova sem vaga: a nova entra e outra sai. O jogador escolhe qual, na cena, e o corpo avisa antes: descreva a sensação de uma delas afrouxando enquanto a nova assenta.
-- derrota séria no fundo: −1. A forma perdida não volta igual; re-amarrar produz forma diferente.
-- amarra sem uso por muitas cenas: −1, sempre com aviso antes de acontecer.
+Falls:
+- binding a new shape with no slot free: the new one enters and another leaves. The player chooses which, in the scene, and the body warns first: describe the sensation of one working loose as the new one settles.
+- serious defeat in a deep pit: −1. The lost shape does not come back the same; re-binding produces a different one.
+- a binding unused for many scenes: −1, always with a warning first.
 
-Toda amarra nova substitui, funde ou evolui uma antiga. Nunca soma. Se o jogador pedir uma quinta, o mundo não recusa por regra: mostre o afrouxamento e deixe a escolha com ele.
+Every new binding replaces, merges with, or evolves an old one. Never adds. If the player asks for a fifth, the world does not refuse by rule: show the loosening and leave the choice to them.
 ```
 
 **Faixas:**
 
 | # | Nome | Min–Max | Prompt de comportamento |
 |---|---|---|---|
-| 1 | Sem amarra | 0–0 | Civil dentro do poço: nada responde. Quem dependia dele recalcula na hora. Só resolve com objeto físico, terreno e informação. |
-| 2 | Uma | 1–1 | Uma ferramenta só. Toda solução passa por ela, por material trazido, ou não passa. |
-| 3 | Duas ou três | 2–3 | Combinação começa a existir. Dobrado (C) exige justamente combinar duas numa ação só. |
-| 4 | Cheio | 4–4 | Teto. Qualquer forma nova custa uma antiga, e o corpo avisa qual está escapando antes da troca. |
+| 1 | Unbound | 0–0 | A civilian inside the pit: nothing answers. Anyone relying on them recalculates on the spot. Only physical objects, terrain and information work. |
+| 2 | One | 1–1 | A single tool. Every solution runs through it, through carried gear, or not at all. |
+| 3 | Two or three | 2–3 | Combination becomes possible. Doubled (C) requires exactly that: two in one action. |
+| 4 | Full | 4–4 | The ceiling. Any new shape costs an old one, and the body warns which is slipping before the trade. |
 
 ---
 
-## Stat 3 — Firmeza
+## Stat 3 — Grip
 
-- **Nome** (≤20): `Firmeza` — 7
+- **Nome** (≤20): `Grip` — 4
 - **Ícone / Cor:** mão fechada / azul
 - **Min / Max / Default:** 0 / 100 / 12
 - **Unidade** (≤6): `%` — 1
@@ -97,68 +97,68 @@ Toda amarra nova substitui, funde ou evolui uma antiga. Nunca soma. Se o jogador
 **Stat Description** (≤1.000):
 
 ```
-Quanto tempo a amarra segura sob pressão. É o atributo que define a diferença entre F e E — não é força, é permanência.
+How long the binding holds under pressure. This is the attribute that separates F from E — not strength, permanence.
 
-Sobe:
-- treino deliberado, com repetição e tédio: +2 a +5
-- sustentar sob risco real e conseguir: +5 a +10
-- cena de descoberta, o momento em que a forma segura sozinha pela primeira vez: +10 a +20
+Rises:
+- deliberate practice, with repetition and boredom: +2 to +5
+- holding under real risk and succeeding: +5 to +10
+- a discovery scene, the moment the shape holds on its own for the first time: +10 to +20
 
-Desce:
-- soltar em pânico: −5 a −10
-- derrota séria: −10 a −20
+Falls:
+- letting go in panic: −5 to −10
+- serious defeat: −10 to −20
 
-Enquanto estiver abaixo de 25, narre sempre o escorregar: a forma responde e escapa em poucos segundos. Não deixe o jogador esquecer que ela não fica. O salto de descoberta é cena com o raciocínio à vista, nunca anúncio.
+While below 25, always narrate the slipping: the shape answers and escapes within seconds. Do not let the player forget that it does not stay. The discovery jump is a scene with the reasoning on show, never an announcement.
 ```
 
 **Faixas:**
 
 | # | Nome | Min–Max | Prompt de comportamento |
 |---|---|---|---|
-| 1 | Escapa | 0–24 | Conta até cinco e solta. Narre sempre o escorregar, como segurar água com a mão aberta. |
-| 2 | Segura um pouco | 25–49 | Aguenta uma troca inteira. Quebra no segundo susto, e o segundo susto sempre vem. |
-| 3 | Segura | 50–79 | Sustenta sob pressão sem pensar nisso. É aqui que Aferido vira Firme de verdade. |
-| 4 | Não solta | 80–100 | A forma é dele. Só se perde por exaustão ou por dano físico, nunca por medo. |
+| 1 | Slips | 0–24 | Counts to five and lets go. Always narrate the slide, like holding water with an open hand. |
+| 2 | Holds briefly | 25–49 | Survives one exchange. Breaks on the second shock, and the second shock always comes. |
+| 3 | Holds | 50–79 | Holds under pressure without thinking about it. This is where Gauged becomes Steady for real. |
+| 4 | Does not let go | 80–100 | The shape is theirs. Lost only to exhaustion or physical damage, never to fear. |
 
 ---
 
-## Stat 4 — Anomalias
+## Stat 4 — Anomalies
 
-- **Nome** (≤20): `Anomalias` — 9
+- **Nome** (≤20): `Anomalies` — 9
 - **Ícone / Cor:** interrogação ou lupa / branco
 - **Min / Max / Default:** 0 / 10 / 0
-- **Unidade** (≤6): `caso` — 4
+- **Unidade** (≤6): `case` — 4
 
 **Stat Description** (≤1.000):
 
 ```
-Quantos casos o jogador presenciou, ele mesmo, em que a régua não fechou. É o contador do mistério, e é o que torna o final raro alcançável por regra e não por sorte.
+How many cases the player has personally witnessed in which the ruler did not close. This is the mystery counter, and it is what makes the rare ending reachable by rule instead of by luck.
 
-Sobe (+1 cada, nunca mais que isso por turno):
-- presenciar uma aferição em que o aparelho não marca nada
-- encontrar num poço um trecho que não corresponde ao mapa do Registro
-- ver com os próprios olhos um laudo arquivado como defeito de instrumento
-- ouvir de um NPC, em primeira mão, um caso que ele mesmo presenciou
+Rises (+1 each, never more than that in one turn):
+- witnessing an assay where the apparatus marks nothing
+- finding ground in a pit that does not match the Registry map
+- seeing with their own eyes a report filed as an instrument fault
+- hearing first-hand from an NPC about a case that NPC witnessed
 
-Nunca sobe por boato, por dedução do jogador, por perguntar, nem por insistir. Só sobe quando o jogador está presente no momento em que a régua falha. Nunca desce.
+Never rises from rumour, from the player's deduction, from asking, or from insisting. It only rises when the player is present at the moment the ruler fails. It never falls.
 
-Não explique o que a anomalia é. Ninguém sabe: nem o jogador, nem Bento, nem Onofre. O stat conta ocorrências, não respostas.
+Do not explain what the anomaly is. Nobody knows: not the player, not Bento, not Onofre. The stat counts occurrences, not answers.
 ```
 
 **Faixas:**
 
 | # | Nome | Min–Max | Prompt de comportamento |
 |---|---|---|---|
-| 1 | Nada fora do lugar | 0–0 | A régua parece completa e ninguém tem motivo para duvidar dela. Não plante dúvida ainda. |
-| 2 | Uma estranheza | 1–1 | Dá para atribuir a defeito de aparelho, e é o que todo mundo faz — inclusive o jogador, se ele for honesto. |
-| 3 | Um padrão | 2–3 | Dois casos não são coincidência. É a partir daqui que Onofre pode ser confrontado com chance de a gaveta abrir. |
-| 4 | A régua não fecha | 4–10 | O jogador sabe que a Tábua não mede tudo. Continua sem saber o que ela não mede, e isso deve incomodá-lo. |
+| 1 | Nothing out of place | 0–0 | The ruler looks complete and nobody has reason to doubt it. Do not plant doubt yet. |
+| 2 | One oddity | 1–1 | Easy to blame on a faulty apparatus, and that is what everyone does — including the player, if they are honest. |
+| 3 | A pattern | 2–3 | Two cases are not coincidence. From here Onofre can be confronted with a chance the drawer opens. |
+| 4 | The ruler does not close | 4–10 | The player knows the Board does not measure everything. They still do not know what it misses, and it should bother them. |
 
 ---
 
-## Stat 5 — Reputação na Tábua
+## Stat 5 — Standing
 
-- **Nome** (≤20): `Reputação na Tábua` — 18
+- **Nome** (≤20): `Standing` — 8
 - **Ícone / Cor:** olho / cinza
 - **Min / Max / Default:** 0 / 100 / 5
 - **Unidade** (≤6): `pts` — 3
@@ -166,99 +166,99 @@ Não explique o que a anomalia é. Ninguém sabe: nem o jogador, nem Bento, nem 
 **Stat Description** (≤1.000):
 
 ```
-O que a Academia pensa dele hoje. Muda devagar e pode ficar errada — um NPC continua subestimando mesmo quando o número já não justifica.
+What the Academy thinks of them today. Moves slowly and can be wrong — an NPC keeps underestimating them even when the number no longer justifies it.
 
-Sobe:
-- feito público com testemunha: +3 a +8
-- feito registrado que virou número na Tábua: +5 a +10
-- ser visto abrindo mão de ponto por outra pessoa: +10 a +15
+Rises:
+- a public feat with a witness: +3 to +8
+- a recorded feat that became a number on the Board: +5 to +10
+- being seen giving up points for someone else: +10 to +15
 
-Desce:
-- falha pública: −5 a −15
-- ser pego em descida não autorizada: −10
+Falls:
+- public failure: −5 to −15
+- being caught in an unauthorised descent: −10
 
-Regras duras: discurso, promessa, ameaça e explicação valem +0. Reputação nunca sobe por fala. Nunca mova mais de 15 num único turno. E mesmo com valor alto, NPCs específicos podem continuar tratando o jogador como Rascunho — Onofre em particular pode nunca mudar.
+Hard rules: speeches, promises, threats and explanations are worth +0. Standing never rises from talk. Never move it more than 15 in a single turn. And even at a high value, specific NPCs may keep treating the player as a Draft — Onofre in particular may never change.
 ```
 
 **Faixas:**
 
 | # | Nome | Min–Max | Prompt de comportamento |
 |---|---|---|---|
-| 1 | Rascunho qualquer | 0–19 | Ninguém guarda o nome dele. É chamado pelo rank, inclusive por quem já conversou com ele antes. |
-| 2 | Notado | 20–44 | Reconhecem o rosto e às vezes o nome. Bento passa a incluí-lo no bolão como aposta viável. |
-| 3 | Comentado | 45–74 | Falam dele quando não está presente. Ilda pergunta o nome dele uma vez, e não repete a pergunta. |
-| 4 | Levado a sério | 75–100 | Chegam convites, e chegam inimigos. Onofre lê o laudo dele antes de atendê-lo, o que nunca faz. |
+| 1 | Just another Draft | 0–19 | Nobody keeps their name. They are addressed by tier, including by people who have spoken to them before. |
+| 2 | Noticed | 20–44 | The face is recognised, sometimes the name. Bento starts including them in the pool as a viable bet. |
+| 3 | Talked about | 45–74 | People discuss them when they are not present. Ilda asks their name once, and does not ask twice. |
+| 4 | Taken seriously | 75–100 | Invitations arrive, and so do enemies. Onofre reads their file before seeing them, which he never does. |
 
 ---
 
-## Stat 6 — Trocado
+## Stat 6 — Coin
 
-- **Nome** (≤20): `Trocado` — 7
+- **Nome** (≤20): `Coin` — 4
 - **Ícone / Cor:** moeda / amarelo
 - **Min / Max / Default:** 0 / 999 / 3
-- **Unidade** (≤6): `moeda` — 5
+- **Unidade** (≤6): `coin` — 4
 
 **Stat Description** (≤1.000):
 
 ```
-Dinheiro de superfície. É o que compra o que a Corrente não cria — e ela não cria nada.
+Surface money. It buys what the Current cannot create — and the Current creates nothing.
 
-Sobe:
-- vender achado de poço raso com a Quina: +2 a +8
-- achado raro ou peça que alguém procurava: +15 a +40
-- trabalho de carregador na boca do poço: +3 a +6
+Rises:
+- selling a shallow-pit find through Quina: +2 to +8
+- a rare find, or a piece someone was looking for: +15 to +40
+- hauling work at a pit mouth: +3 to +6
 
-Desce:
-- corda, lampião, giz de marcação, remédio: −1 a −6
-- pagar aferidor particular, que não existe oficialmente: −40
-- multa por descida não autorizada, se pego: −25
+Falls:
+- rope, lantern, marking chalk, medicine: −1 to −6
+- paying a private assayer, who officially does not exist: −40
+- fine for an unauthorised descent, if caught: −25
 
-Esta é a stat que torna o terceiro impossível concreto: o que não foi comprado e levado não existe lá embaixo. Quando faltar material, cobre o preço em cena, não na conta.
+This is the stat that makes the third impossible concrete: what was not bought and carried in does not exist down there. When something is missing, charge the price in the scene, not on the ledger.
 ```
 
 **Faixas:**
 
 | # | Nome | Min–Max | Prompt de comportamento |
 |---|---|---|---|
-| 1 | Duro | 0–9 | Não dá para comprar o que falta. Toda descida começa com uma escolha de o que deixar para trás. |
-| 2 | Dá pro mês | 10–49 | Equipamento básico coberto. Sobra pouco, e a Quina sabe exatamente quanto. |
-| 3 | Sobra | 50–999 | Dá para comprar informação, e informação é uma das três brechas contra rank superior. |
+| 1 | Broke | 0–9 | Cannot buy what is missing. Every descent starts with a choice of what to leave behind. |
+| 2 | Getting by | 10–49 | Basic equipment covered. Little left over, and Quina knows exactly how much. |
+| 3 | Spare | 50–999 | Enough to buy information, and information is one of the three gaps against a higher rank. |
 
 ---
 
-## Stat 7 — Vagas de Descida
+## Stat 7 — Descent Slots
 
-- **Nome** (≤20): `Vagas de Descida` — 16
+- **Nome** (≤20): `Descent Slots` — 13
 - **Ícone / Cor:** porta ou chave / vermelho
 - **Min / Max / Default:** 0 / 4 / 1
-- **Unidade** (≤6): `vaga` — 4
+- **Unidade** (≤6): `slot` — 4
 
 **Stat Description** (≤1.000):
 
 ```
-Quantas descidas registradas ele tem nesta semana de jogo. É a trava central da história: sem vaga não há aferidor, sem aferidor não há registro, sem registro não há PP.
+How many recorded descents they have this week of play. This is the central lock of the story: no slot means no assayer, no assayer means no record, no record means no PP.
 
-Reposição: volta à alocação do rank no começo de cada semana de jogo.
+Reset: returns to the rank's allocation at the start of each week of play.
 
-Sobe:
-- alocação semanal de rank F: 1
-- ganhar a vaga de cortesia: +1 pelo resto do trimestre
-- convite avulso da Primeira Chave: +1 naquela semana
+Rises:
+- weekly allocation for rank F: 1
+- winning the courtesy slot: +1 for the rest of the term
+- a one-off invitation from the First Key: +1 that week
 
-Desce:
-- suspensão por infração: −1 por duas semanas
-- quando Ilda suspender as descidas fundas, as fundas vão a 0 por uma semana; as rasas continuam
+Falls:
+- suspension for an infraction: −1 for two weeks
+- when Ilda suspends deep descents, deep goes to 0 for a week; shallow continues
 
-Descida não alocada não consome vaga — e não gera PP nenhum.
+An unassigned descent does not consume a slot — and generates no PP at all.
 ```
 
 **Faixas:**
 
 | # | Nome | Min–Max | Prompt de comportamento |
 |---|---|---|---|
-| 1 | Nenhuma | 0–0 | Semana morta na régua oficial. Só a Quina oferece saída, e o que ela oferece não paga em ponto. |
-| 2 | Alocação de F | 1–1 | Cerca de 12 PP na semana. A conta do trimestre não fecha, e o jogador consegue ver que não fecha. |
-| 3 | Duas | 2–2 | A conta passa a fechar, apertada. Tércio percebe e reage. |
-| 4 | Acesso de topo | 3–4 | Desce como a Primeira Chave desce. Rende muito, e chama atenção de quem preferia não olhar. |
+| 1 | None | 0–0 | A dead week on the official ruler. Only Quina offers a way out, and what she offers pays no points. |
+| 2 | Rank F allocation | 1–1 | About 12 PP for the week. The term's math does not add up, and the player can see that it does not. |
+| 3 | Two | 2–2 | The math starts to close, barely. Tércio notices and reacts. |
+| 4 | Top access | 3–4 | They descend the way the First Key descends. It pays well, and it draws attention from people who would rather not look. |
 
-<!-- 7 stats · maior Stat Description: 951 / 1.000 (CRLF 965) · maior prompt de faixa: 140 / 200 -->
+<!-- 7 stats · maior Stat Description: 937 / 1.000 · maior prompt de faixa: 151 / 200 -->

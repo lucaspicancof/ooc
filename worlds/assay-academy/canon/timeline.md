@@ -1,11 +1,11 @@
-# Linha do tempo — Arco 01
+# Timeline — Arc 01
 
-Cinco eventos que acontecem **mesmo que o jogador não faça nada**. O mundo não espera.
+Five events that happen **whether or not the player does anything**. The world does not wait.
 
-| Turno | Evento | Efeito colateral no jogador |
+| Turn | Event | Side effect on the player |
 |---|---|---|
-| 4 | O Registro lacra uma boca de poço raso não alocada, na varredura trimestral de rotina. | A Quina perde uma rota e endurece a negociação. O que custava um favor passa a custar dinheiro. |
-| 9–10 | A vaga de cortesia é anunciada. Com ou sem o jogador na disputa. | Fecha a rota oficial para descida funda no ano. Primeiro final possível. |
-| 12 | Aferição obrigatória de fecho de trimestre: todo F e todo E passam pelo aparelho. | É o relógio que encurrala o Bento. Ninguém pode faltar. |
-| 15 | A Primeira Chave perde alguém num fundo — ferimento grave, não morte. A Ilda suspende as descidas fundas por uma semana. | Fecha a janela do jogador bem quando ele estava pronto para usá-la. |
-| 20 | Fecho do trimestre: a Tábua é reafixada no pátio. | Todo mundo sobe, cai ou fica. O nome do jogador está lá, com o número que ele tiver. |
+| 4 | The Registry seals an unassigned shallow pit mouth in the routine quarterly sweep. | Quina loses a route and hardens her terms. What used to cost a favour now costs money. |
+| 9–10 | The courtesy slot is announced. With or without the player in the running. | Closes the official route to a deep descent for the year. First possible ending. |
+| 12 | Mandatory end-of-term assay: every F and every E goes through the apparatus. | This is the clock that corners Bento. Nobody can skip it. |
+| 15 | The First Key loses someone in the deep — badly injured, not killed. Ilda suspends deep descents for a week. | Closes the player's window exactly when they were ready to use it. |
+| 20 | Term closes: the Board is reposted in the courtyard. | Everyone rises, falls or stays. The player's name is on it, with whatever number they have. |

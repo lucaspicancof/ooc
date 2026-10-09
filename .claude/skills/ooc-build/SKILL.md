@@ -54,7 +54,9 @@ Pelo menos um é de derrota ou custo alto. Ordene do mais específico para o mai
 só o primeiro que bate as condições é entregue. As regras usam os stats que você acabou de
 criar, com os operadores da plataforma.
 
-**Keyword Book** — ordene por prioridade, já que só 3 disparam por vez:
+**Keyword Book** — cada nota tem **Retrievable Body de 800 caracteres**, que não cabe ficha
+completa de NPC: leve só o que o Custom Prompt não tem. Ordene por prioridade, já que só 3
+disparam por vez:
 escala de poder → elenco (`_index.md`) → regra dura do mundo → facções → lugares.
 Gatilhos têm que ser **nomes próprios e termos exclusivos do mundo**. Rejeite gatilhos genéricos
 como "poder", "cidade", "escola" — eles disparam junto e roubam as vagas.

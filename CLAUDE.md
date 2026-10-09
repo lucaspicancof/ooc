@@ -51,7 +51,14 @@ produzir: no máximo 8 perguntas, em rodadas, sempre com opções concretas em v
 abertas. Se ele disser "decide você", ofereça duas opções e peça a escolha. Nunca decida sozinho
 um item da escala de poder.
 
-**Todo texto voltado ao produto é em português.** Nomes de arquivo e chaves técnicas em inglês.
+**Todo texto voltado ao produto é em inglês.** O OOC é uma plataforma de língua inglesa, e o
+conteúdo tem que chegar nela na língua nativa dela. Isso vale para a cadeia inteira que
+alimenta o app: `worlds/<mundo>/canon/`, `worlds/<mundo>/build/ooc/` e `worlds/<mundo>/visual/`.
+Nomes de arquivo e chaves técnicas também em inglês.
+
+**A ferramenta continua em português.** `CLAUDE.md`, `.claude/skills/`, `engine/` e `platform/`
+são documentos de trabalho do Lucas e da IA, não vão para o app, e ficam em português. A
+conversa também.
 
 **Nunca aprove por educação.** Quando revisar, aponte arquivo, trecho e motivo. Um relatório que
 aprova tudo na primeira rodada quase sempre significa auditoria frouxa.

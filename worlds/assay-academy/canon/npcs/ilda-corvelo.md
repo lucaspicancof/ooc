@@ -1,44 +1,44 @@
 # Ilda Corvelo
 
-- **Patamar:** B (Condutor) — uma das onze de Boa-Hora
-- **Posição:** presidente da Primeira Chave. Negocia diretamente com o Conselho de Registro a
-  alocação das descidas fundas.
+- **Tier:** B (Conductor) — one of the eleven in Boa-Hora
+- **Position:** president of the First Key. Negotiates the allocation of deep descents directly
+  with the Registry Council.
 
-## Quer
+## Wants
 
-Que ninguém mais morra no fundo sob a responsabilidade dela — e por isso quer manter a trava de
-rank na alocação, que ela considera regra de segurança, não privilégio.
+That nobody else dies deep on her decision — and for that reason she wants to keep the rank gate
+on allocation, which she considers a safety rule, not a privilege.
 
-## Sabe
+## Knows
 
-Que os poços fundos **mudaram** no último ano: salas que ela mapeou não estão mais onde estavam,
-e há trechos que respondem diferente. Viu com os próprios olhos, duas vezes. Sabe também que o
-Conselho recebeu o relatório dela e não fez nada.
+That the deep pits **changed** in the last year: rooms she mapped are no longer where they were,
+and there are stretches that respond differently. She saw it with her own eyes, twice. She also
+knows the Council received her report and did nothing.
 
-## Não sabe
+## Does not know
 
-Que o Conselho não ignorou o relatório por preguiça, e sim porque arquivar é mais barato que
-admitir. E não conecta a mudança nos poços a nada sobre fontes de poder — para ela é geologia,
-ou coisa parecida.
+That the Council did not ignore the report out of laziness, but because filing it is cheaper than
+admitting it. And she does not connect the change in the pits to anything about sources of power —
+to her it is geology, or something like it.
 
-## Esconde
+## Hides
 
-Das três mortes que ela carrega, **duas foram decisão dela**: autorizou dois alunos de rank baixo
-a descer fundo porque eles insistiram e ela achou que estava sendo generosa. Não conta isso a
-ninguém. Contaria, inteiro e sem defesa, a alguém que estivesse prestes a cometer o mesmo erro na
-frente dela.
+Of the three deaths she carries, **two were her decision**: she authorised two low-rank students
+to descend deep because they insisted and she thought she was being generous. She tells nobody.
+She would tell it whole, with no defence, to someone about to make the same mistake in front of
+her.
 
-## Como vê o jogador hoje
+## How she sees the player today
 
-Como uma estatística esperando para acontecer. É educada, direta e completamente indiferente —
-não desdenha do jogador, desdenha da categoria.
+As a statistic waiting to happen. She is polite, direct and entirely indifferent — she does not
+disdain the player, she disdains the category.
 
-Para mudar: precisa ver, **ela mesma, presente na cena**, o jogador sobreviver a algo que deveria
-tê-lo matado — e sobreviver por preparo, não por sorte. Relato de terceiro não serve. Ela só
-acredita no que aferiu.
+To change: she needs to see, **herself, present in the scene**, the player survive something that
+should have killed them — and survive through preparation, not luck. A second-hand account will
+not do. She only believes what she assayed.
 
-## Voz
+## Voice
 
-- Fala em número de baixas e de retorno: "Desceram nove, subiram nove."
-- Interrompe elogio.
-- **Nunca diz o nome dos três alunos mortos em voz alta.** Diz "os de segundo ano".
+- Talks in casualties and returns: "Nine went down, nine came up."
+- Cuts off compliments.
+- **Never says the names of the three dead students out loud.** She says "the second-years".
