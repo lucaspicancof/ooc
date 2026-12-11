@@ -56,6 +56,19 @@ conteúdo tem que chegar nela na língua nativa dela. Isso vale para a cadeia in
 alimenta o app: `worlds/<mundo>/canon/`, `worlds/<mundo>/build/ooc/` e `worlds/<mundo>/visual/`.
 Nomes de arquivo e chaves técnicas também em inglês.
 
+**Mundos para o Lucas jogar (decidido em 11/12/2026).** Um mundo pode ser feito para o próprio
+Lucas jogar no SillyTavern com IA local, em vez de ir para o OOC (o primeiro é `worlds/murim/`).
+Nesses mundos valem três exceções:
+
+- **Idioma:** o cânone e o build são em português, porque é a língua em que ele joga.
+- **Camada selada:** segredos, traições, relógios de facção e a verdade por trás da premissa
+  ficam em `worlds/<mundo>/selado/`, inventados pelo Claude dentro do que o Lucas decidiu na
+  camada pública. O Lucas **nunca lê** essa pasta, e ninguém mostra, cita nem resume o conteúdo
+  dela na conversa. A regra "não invente o mundo sozinho" continua valendo para tudo fora dela,
+  e a escala de poder continua sendo decisão dele.
+- **Revisão cega:** a pasta selada é revisada por um agente que não participou da escrita e que
+  responde só "ok" ou "problema em <arquivo>", sem revelar o conteúdo.
+
 **A ferramenta continua em português.** `CLAUDE.md`, `.claude/skills/`, `engine/` e `platform/`
 são documentos de trabalho do Lucas e da IA, não vão para o app, e ficam em português. A
 conversa também.
