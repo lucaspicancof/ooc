@@ -59,8 +59,27 @@ const dados = {
   tags: [mundo], creator: 'oficina', character_version: '1',
   extensions: { world: fonte.livro }, // sem character_book embutido: o livro fica só no World Info, com todas as opções
 };
-const v2 = { spec: 'chara_card_v2', spec_version: '2.0', data: dados };
-const v3 = { spec: 'chara_card_v3', spec_version: '3.0', data: { ...dados, group_only_greetings: [], assets: [] } };
+// O SillyTavern guarda no cartão qual foi a última conversa ("chat"). Sem isso, ao reexportar,
+// ele abre uma conversa vazia e o jogador acha que perdeu a dele. Copiamos do cartão atual.
+function lerChara(arquivo) {
+  if (!existsSync(arquivo)) return null;
+  const b = readFileSync(arquivo);
+  for (let p = 8; p + 8 <= b.length;) {
+    const len = b.readUInt32BE(p), tipo = b.toString('latin1', p + 4, p + 8);
+    if (tipo === 'tEXt') {
+      const d = b.subarray(p + 8, p + 8 + len), z = d.indexOf(0);
+      if (d.toString('latin1', 0, z) === 'chara') {
+        try { return JSON.parse(Buffer.from(d.toString('latin1', z + 1), 'base64').toString('utf8')); } catch { return null; }
+      }
+    }
+    p += 12 + len;
+  }
+  return null;
+}
+const anterior = lerChara(join(destino, 'characters', `${fonte.nome}.png`));
+const manter = anterior?.chat ? { chat: anterior.chat, create_date: anterior.create_date } : {};
+const v2 = { ...manter, spec: 'chara_card_v2', spec_version: '2.0', data: dados };
+const v3 = { ...manter, spec: 'chara_card_v3', spec_version: '3.0', data: { ...dados, group_only_greetings: [], assets: [] } };
 
 function chunk(tipo, conteudo) {
   const len = Buffer.alloc(4); len.writeUInt32BE(conteudo.length);
@@ -77,13 +96,15 @@ const iend = base.lastIndexOf(Buffer.from('IEND', 'latin1')) - 4;
 const png = Buffer.concat([base.subarray(0, iend), tEXt('chara', v2), tEXt('ccv3', v3), base.subarray(iend)]);
 
 // World Info avulso (formato do SillyTavern). Ele é o que o chat usa de fato, pelo extensions.world.
+// Constantes ficam no topo (nunca mudam). As que ligam e desligam vão para perto do fim (@D 2):
+// mudar o topo obriga o modelo a reler a conversa inteira (Gemma usa SWA, sem context shift).
 const wi = { entries: Object.fromEntries(fonte.entradas.map((e, i) => [i, {
   uid: i, key: e.keys ?? [], keysecondary: e.secondary ?? [], comment: e.comment, content: e.content,
   constant: !!e.constant, vectorized: false, selective: !!e.secondary?.length, selectiveLogic: e.logic === 'and_all' ? 3 : 0,
-  addMemo: true, order: e.order ?? 100, position: 0, disable: false, excludeRecursion: true,
+  addMemo: true, order: e.order ?? 100, position: e.constant ? 0 : 4, disable: false, excludeRecursion: true,
   preventRecursion: true, delayUntilRecursion: false, probability: 100, useProbability: true,
-  depth: 4, group: '', groupOverride: false, groupWeight: 100, scanDepth: null, caseSensitive: false,
-  matchWholeWords: true, useGroupScoring: null, automationId: '', role: null,
+  depth: 2, group: '', groupOverride: false, groupWeight: 100, scanDepth: null, caseSensitive: false,
+  matchWholeWords: true, useGroupScoring: null, automationId: '', role: e.constant ? null : 0,
   sticky: e.sticky ?? 0, cooldown: e.cooldown ?? 0, delay: e.delay ?? 0, displayIndex: i,
 }])) };
 
