@@ -81,4 +81,19 @@ export default {
 [Objetivo: ficar entre os 30 do placar · Pergunta: quem deixou o corte fino?]
 [Dia 60/100 · Terceira Classe · Qi 10,0 anos (gargalo; Segunda Classe: 20) · Placar 3º/100 · Cultivo: Técnica básica do Culto (conhece: Respiração herdada) · Luta 2/5: Passo curto, Espada básica]`,
   entradas: [...publicas, ...selado],
+
+  // Imagens (Pollinations): aparência fixa de quem aparece, para o desenho manter os rostos.
+  // Em inglês (o modelo de imagem desenha melhor). A descrição fica visível no chat: nada de nome
+  // que o jogador ainda não ouviu nem segredo. O gatilho (regex no texto da cena) pode usar o nome.
+  visual: {
+    protagonista: 'Main character: a tall lanky 14-year-old Korean boy, thin sharp-featured face, short messy black hair, striking glowing violet purple eyes, worn plain grey trainee robe tied with a cloth sash.',
+    personagens: [
+      { gatilho: '/hyeok/i', aparencia: 'The instructor: a lean, hard Korean man of 38, not tall, black martial arts tunic, arms crossed, a scar running across his mouth, cold weighing eyes, short black hair in a topknot.' },
+      { gatilho: '/(?<![\\d,])41(?![\\d,])|hwa\\s*seol/i', aparencia: 'Girl number 41: a 14-year-old Korean girl, long black hair tied in a tight high ponytail, cold steel-grey eyes, calm guarded expression, straight disciplined posture, plain trainee clothes.' },
+      { gatilho: '/(número|numero|placa|nº)\\s*3(?![\\d,])|mun-?jin/i', aparencia: 'Boy number 3: a well-fed 15-year-old Korean boy, broad shoulders, cleaner and finer clothes than the others, neatly combed black hair, arrogant smirk.' },
+      { gatilho: '/pardal/i', aparencia: 'Pardal (Sparrow): a small scrawny 14-year-old Korean boy, big nervous eyes, unruly brown hair, torn patched clothes, hunched posture.' },
+      { gatilho: '/tia\\s*ok/i', aparencia: 'The kitchen slave woman: about 55, grey hair under a cloth wrap, weathered sharp face, stained apron, sleeves rolled up.' },
+      { gatilho: '/yeom|anci[ãa]o/i', aparencia: 'The elder: looks about 60, long white hair and beard, refined dark robes with silver embroidery, calm and terrifying presence.' },
+    ],
+  },
 };

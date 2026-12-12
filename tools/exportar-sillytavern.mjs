@@ -108,10 +108,58 @@ const wi = { entries: Object.fromEntries(fonte.entradas.map((e, i) => [i, {
   sticky: e.sticky ?? 0, cooldown: e.cooldown ?? 0, delay: e.delay ?? 0, displayIndex: i,
 }])) };
 
+// Atalhos (Quick Replies) que rodam sozinhos depois de cada resposta do Mestre.
+// "Imagem": limpa a cena (tira linhas de estado e sugestões), junta a aparência de quem foi citado
+// e pede a imagem. "Memória": a cada 60 mensagens, resume e oculta as antigas, para o prompt não
+// bater no limite (cortar o começo obriga o modelo a reler tudo).
+const limparCena = '/replace mode=regex pattern="/\\[Dia[\\s\\S]*$/" replacer="" {{lastMessage}} | /replace mode=regex pattern="/[\\"*_]/g" replacer="" | /replace mode=regex pattern="/\\s+/g" replacer=" " | /substr start=-1200 {{pipe}}';
+const v = fonte.visual ?? { protagonista: '', personagens: [] };
+for (const p of v.personagens) {
+  if (!/^\/.+\/[a-z]*$/.test(p.gatilho) || /"/.test(p.gatilho + p.aparencia) || /[{}|]/.test(p.aparencia)) {
+    console.error(`visual: gatilho/aparência inválidos (sem aspas, chaves ou |): ${p.gatilho}`); process.exit(1);
+  }
+}
+const elenco = v.personagens.map(p =>
+  `/test pattern="${p.gatilho}" {{getvar::img_cena}} |\n/if left={{pipe}} right=true rule=eq {: /setvar key=img_elenco {{getvar::img_elenco}} ${p.aparencia} :} |`).join('\n');
+const qrImagem = `/if left={{lastMessage}} right="[Dia " rule=in {:
+${limparCena} |
+/setvar key=img_cena {{pipe}} |
+/flushvar img_elenco |
+${elenco}
+/sd Ancient martial arts sect. ${v.protagonista} {{getvar::img_elenco}} Draw one illustration of this scene from a Portuguese story (no text in the image): {{getvar::img_cena}}
+:}`;
+const qrMemoria = `/sub {{lastMessageId}} {{getvar::corte}} |
+/if left={{pipe}} right=60 rule=gte {:
+/echo Organizando a memória do Mestre (leva uns 2 minutos, espere antes de jogar)... |
+/gen lock=on Pausa na história: não narre, não escreva linhas de estado nem sugestões. Escreva em português um RESUMO ATUALIZADO de tudo o que aconteceu até agora, juntando o [Resumo da história até aqui] com as mensagens seguintes. Até 550 palavras, em tópicos curtos com o dia de cada coisa: acontecimentos em ordem, pessoas e o que o jogador sabe delas, técnicas e progresso do jogador, mistérios em aberto. Termine com uma linha Estado atual copiando a última linha de estado. Só fatos já narrados, nada inventado. |
+/setvar key=resumo [Resumo da história até aqui. As mensagens antigas foram ocultadas; este resumo vale como memória do que já aconteceu.]{{newline}}{{pipe}} |
+/inject id=resumo position=after {{getvar::resumo}} |
+/sub {{lastMessageId}} 20 |
+/setvar key=corte {{pipe}} |
+/hide 0-{{getvar::corte}} |
+/echo Memória do Mestre atualizada. Pode jogar.
+:}`;
+const qr = (id, label, title, message, isHidden) => ({
+  id, icon: '', showLabel: false, label, title, message, contextList: [], preventAutoExecute: true, isHidden,
+  executeOnStartup: false, executeOnUser: false, executeOnAi: true, executeOnChatChange: false,
+  executeOnGroupMemberDraft: false, executeOnNewChat: false, executeBeforeGeneration: false, automationId: '',
+});
+const atalhos = {
+  version: 2, name: 'Imagens', disableSend: false, placeBeforeInput: false, injectInput: false,
+  color: 'transparent', onlyBorderColor: false, idIndex: 2,
+  qrList: [
+    qr(1, 'Imagem', 'Gera a imagem da última cena (roda sozinho após cada resposta do Mestre)', qrImagem, false),
+    qr(2, 'Memória', 'Resume a história e oculta mensagens antigas quando a conversa cresce (roda sozinho)', qrMemoria, true),
+  ],
+};
+
 mkdirSync(join(destino, 'characters'), { recursive: true });
 mkdirSync(join(destino, 'worlds'), { recursive: true });
+mkdirSync(join(destino, 'QuickReplies'), { recursive: true });
 writeFileSync(join(destino, 'characters', `${fonte.nome}.png`), png);
 writeFileSync(join(destino, 'worlds', `${fonte.livro}.json`), JSON.stringify(wi, null, 2));
+writeFileSync(join(destino, 'QuickReplies', 'Imagens.json'), JSON.stringify(atalhos, null, 2));
+// Ligue no SillyTavern (uma vez): Extensões → Quick Reply → Enable, e o set "Imagens" como global.
 console.log(`ok: "${fonte.nome}" com ${fonte.entradas.length} entradas (${fonte.entradas.filter(e => e.constant).length} constantes, ~${constTokens} tokens sempre no contexto)`);
 
 /* Formato de worlds/<mundo>/sillytavern.mjs:
@@ -119,5 +167,6 @@ export default {
   nome, livro, descricao, cenario, system_prompt, first_mes,
   entradas: [{ comment, content, keys?, secondary?, logic? ('and_any' padrão | 'and_all'), constant?, order?, delay?, sticky?, cooldown? }],
   // keys que começam com / são regex (/padrão/flags). Recursão desligada: uma entrada não ativa outra.
+  visual?: { protagonista, personagens: [{ gatilho: '/regex/i', aparencia }] }, // imagens; em inglês
 };
 Coloque um worlds/<mundo>/avatar.png para ter imagem própria no cartão. */
